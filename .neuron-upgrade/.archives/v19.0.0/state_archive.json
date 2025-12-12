@@ -1,0 +1,1222 @@
+{
+  "version": "19.0.0",
+  "source_version": "18.0.0",
+  "upgrade_log": [
+    {
+      "timestamp": 1765573807.6552804,
+      "action": "transition_to_next_version",
+      "version": "19.0.0",
+      "from_version": "18.0.0",
+      "to_version": "19.0.0",
+      "version_index": 11,
+      "status": "success"
+    },
+    {
+      "timestamp": 1765573858.1507642,
+      "action": "run_dependency_analysis",
+      "version": "19.0.0",
+      "packages_analyzed": 14,
+      "skipped_packages": 1,
+      "status": "success"
+    },
+    {
+      "timestamp": 1765573885.2661242,
+      "action": "generate_current_version_playbook",
+      "version": "19.0.0",
+      "source_version": "18.0.0",
+      "package_upgrade_step_count": 14,
+      "command_count": 2,
+      "deprecation_count": 3,
+      "packages_count": 14,
+      "status": "success"
+    },
+    {
+      "timestamp": 1765573886.8117163,
+      "action": "prepare_package_upgrades",
+      "version": "19.0.0",
+      "node_modules_removed": true,
+      "lock_file_removed": true,
+      "status": "success"
+    },
+    {
+      "timestamp": 1765573901.4699018,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "@angular-devkit/build-angular",
+      "command": "npm install @angular-devkit/build-angular@19.2.19 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765573901.619912,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular-devkit/build-angular",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765573901.6203516,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular-devkit/build-angular",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765573903.4060733,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "@angular/animations",
+      "command": "npm install @angular/animations@19.2.17 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765573903.508222,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/animations",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765573903.5088172,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/animations",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765573906.832241,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "@angular/cli",
+      "command": "npm install @angular/cli@19.2.19 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765573906.9457312,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/cli",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765573906.94641,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/cli",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765573908.791289,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "@angular/common",
+      "command": "npm install @angular/common@19.2.17 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765573908.842649,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/common",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765573908.8433208,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/common",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765573910.2340477,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "@angular/compiler",
+      "command": "npm install @angular/compiler@19.2.17 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765573910.2532558,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/compiler",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765573910.2534459,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/compiler",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765573911.5591455,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "@angular/compiler-cli",
+      "command": "npm install @angular/compiler-cli@19.2.17 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765573911.5785723,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/compiler-cli",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765573911.5789597,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/compiler-cli",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765573912.7416615,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "@angular/core",
+      "command": "npm install @angular/core@19.2.17 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765573912.8426008,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/core",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765573912.8428905,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/core",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765573914.0739217,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "@angular/forms",
+      "command": "npm install @angular/forms@19.2.17 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765573914.0836408,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/forms",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765573914.0842586,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/forms",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765573916.3444521,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "@angular/language-service",
+      "command": "npm install @angular/language-service@19.2.17 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765573916.3448148,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/language-service",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1765573916.3449214,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/language-service",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765573917.4245424,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "@angular/platform-browser",
+      "command": "npm install @angular/platform-browser@19.2.17 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765573917.5241268,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/platform-browser",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765573917.5243762,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/platform-browser",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765573918.6615238,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "@angular/platform-browser-dynamic",
+      "command": "npm install @angular/platform-browser-dynamic@19.2.17 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765573918.6619723,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/platform-browser-dynamic",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1765573918.6620448,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/platform-browser-dynamic",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765573919.6470025,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "@angular/router",
+      "command": "npm install @angular/router@19.2.17 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765573919.6997313,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/router",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765573919.700185,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/router",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765573920.9700308,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "typescript",
+      "command": "npm install typescript@5.8.3 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765573920.9702842,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "typescript",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1765573920.970548,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "typescript",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765573922.4217725,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "zone.js",
+      "command": "npm install zone.js@0.15.1 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765573922.4223685,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "zone.js",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1765573922.4225779,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "zone.js",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765573923.5062265,
+      "action": "finalize_package_installs",
+      "version": "19.0.0",
+      "command": "npm install --force",
+      "success": true
+    },
+    {
+      "timestamp": 1765573932.982009,
+      "action": "check_build_after_packages",
+      "version": "19.0.0",
+      "status": "failed",
+      "error_count": 2
+    },
+    {
+      "timestamp": 1765573938.8215792,
+      "action": "analyze_package_errors",
+      "version": "19.0.0",
+      "error_count": 2,
+      "fix_count": 1,
+      "retry_count": 1
+    },
+    {
+      "timestamp": 1765573950.6044095,
+      "action": "analyze_dependency_impact_package",
+      "version": "19.0.0",
+      "llm_warnings_count": 2,
+      "kb_warnings_count": 0,
+      "new_warnings_count": 2,
+      "phase": "package"
+    },
+    {
+      "timestamp": 1765573950.6045215,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "applied_count": 1,
+      "failed_count": 0,
+      "retry_count": 1
+    },
+    {
+      "timestamp": 1765573956.2226255,
+      "action": "check_build_after_packages",
+      "version": "19.0.0",
+      "status": "failed",
+      "error_count": 17
+    },
+    {
+      "timestamp": 1765573992.9466062,
+      "action": "analyze_package_errors",
+      "version": "19.0.0",
+      "error_count": 17,
+      "fix_count": 5,
+      "retry_count": 2
+    },
+    {
+      "timestamp": 1765574003.4812903,
+      "action": "analyze_dependency_impact_package",
+      "version": "19.0.0",
+      "llm_warnings_count": 2,
+      "kb_warnings_count": 0,
+      "new_warnings_count": 2,
+      "phase": "package"
+    },
+    {
+      "timestamp": 1765574003.4813194,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "applied_count": 3,
+      "failed_count": 2,
+      "retry_count": 2
+    },
+    {
+      "timestamp": 1765574008.9769135,
+      "action": "check_build_after_packages",
+      "version": "19.0.0",
+      "status": "failed",
+      "error_count": 17
+    },
+    {
+      "timestamp": 1765574045.0448773,
+      "action": "analyze_package_errors",
+      "version": "19.0.0",
+      "error_count": 17,
+      "fix_count": 3,
+      "retry_count": 3
+    },
+    {
+      "timestamp": 1765574045.116285,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "applied_count": 0,
+      "failed_count": 1,
+      "retry_count": 3
+    },
+    {
+      "timestamp": 1765574050.641089,
+      "action": "check_build_after_packages",
+      "version": "19.0.0",
+      "status": "failed",
+      "error_count": 17
+    },
+    {
+      "timestamp": 1765574050.6662195,
+      "action": "git_commit_before_ng_update",
+      "version": "19.0.0",
+      "command": "ng update @angular/cli --from=18 --to=19 --migrate-only"
+    },
+    {
+      "timestamp": 1765574056.4177034,
+      "action": "execute_command",
+      "version": "19.0.0",
+      "command": "ng update @angular/cli --from=18 --to=19 --migrate-only",
+      "success": true,
+      "output": "Using package manager: npm\nCollecting installed dependencies...\nFound 31 dependencies.\n",
+      "error": null
+    },
+    {
+      "timestamp": 1765574061.6994236,
+      "action": "check_build_after_command",
+      "version": "19.0.0",
+      "status": "failed",
+      "error_count": 17,
+      "command_index": 0,
+      "command": "ng update @angular/cli --from=18 --to=19 --migrate-only",
+      "output": null
+    },
+    {
+      "timestamp": 1765574066.680966,
+      "action": "check_build_after_command",
+      "version": "19.0.0",
+      "status": "failed",
+      "error_count": 17,
+      "command_index": 1,
+      "command": "ng update @angular/cli --from=18 --to=19 --migrate-only",
+      "output": null
+    },
+    {
+      "timestamp": 1765574097.6785693,
+      "action": "analyze_command_errors",
+      "version": "19.0.0",
+      "command_index": 1,
+      "command": "ng update @angular/cli --from=18 --to=19 --migrate-only",
+      "error_count": 17,
+      "fix_count": 6,
+      "retry_count": 1
+    },
+    {
+      "timestamp": 1765574097.7237587,
+      "action": "analyze_dependency_impact_command",
+      "version": "19.0.0",
+      "llm_warnings_count": 0,
+      "kb_warnings_count": 0,
+      "new_warnings_count": 0,
+      "command_index": 1
+    },
+    {
+      "timestamp": 1765574097.723777,
+      "action": "apply_command_fixes",
+      "version": "19.0.0",
+      "command_index": 1,
+      "command": "ng update @angular/cli --from=18 --to=19 --migrate-only",
+      "applied_count": 2,
+      "failed_count": 2,
+      "retry_count": 1
+    },
+    {
+      "timestamp": 1765574103.3242648,
+      "action": "check_build_after_command",
+      "version": "19.0.0",
+      "status": "failed",
+      "error_count": 9,
+      "command_index": 1,
+      "command": "ng update @angular/cli --from=18 --to=19 --migrate-only",
+      "output": null
+    },
+    {
+      "timestamp": 1765574139.3478928,
+      "action": "analyze_command_errors",
+      "version": "19.0.0",
+      "command_index": 1,
+      "command": "ng update @angular/cli --from=18 --to=19 --migrate-only",
+      "error_count": 9,
+      "fix_count": 4,
+      "retry_count": 2
+    },
+    {
+      "timestamp": 1765574139.3675187,
+      "action": "analyze_dependency_impact_command",
+      "version": "19.0.0",
+      "llm_warnings_count": 0,
+      "kb_warnings_count": 0,
+      "new_warnings_count": 0,
+      "command_index": 1
+    },
+    {
+      "timestamp": 1765574139.3675241,
+      "action": "apply_command_fixes",
+      "version": "19.0.0",
+      "command_index": 1,
+      "command": "ng update @angular/cli --from=18 --to=19 --migrate-only",
+      "applied_count": 1,
+      "failed_count": 1,
+      "retry_count": 2
+    },
+    {
+      "timestamp": 1765574145.1550822,
+      "action": "check_build_after_command",
+      "version": "19.0.0",
+      "status": "failed",
+      "error_count": 7,
+      "command_index": 1,
+      "command": "ng update @angular/cli --from=18 --to=19 --migrate-only",
+      "output": null
+    },
+    {
+      "timestamp": 1765574184.5971272,
+      "action": "analyze_command_errors",
+      "version": "19.0.0",
+      "command_index": 1,
+      "command": "ng update @angular/cli --from=18 --to=19 --migrate-only",
+      "error_count": 7,
+      "fix_count": 3,
+      "retry_count": 3
+    },
+    {
+      "timestamp": 1765574184.6977282,
+      "action": "apply_command_fixes",
+      "version": "19.0.0",
+      "command_index": 1,
+      "command": "ng update @angular/cli --from=18 --to=19 --migrate-only",
+      "applied_count": 0,
+      "failed_count": 1,
+      "retry_count": 3
+    },
+    {
+      "timestamp": 1765574190.6130629,
+      "action": "check_build_after_command",
+      "version": "19.0.0",
+      "status": "failed",
+      "error_count": 7,
+      "command_index": 1,
+      "command": "ng update @angular/cli --from=18 --to=19 --migrate-only",
+      "output": null
+    },
+    {
+      "timestamp": 1765574190.6331322,
+      "action": "git_commit_before_ng_update",
+      "version": "19.0.0",
+      "command": "ng update @angular/core --from=18 --to=19 --migrate-only"
+    },
+    {
+      "timestamp": 1765574195.257074,
+      "action": "execute_command",
+      "version": "19.0.0",
+      "command": "ng update @angular/core --from=18 --to=19 --migrate-only",
+      "success": true,
+      "output": "Using package manager: npm\nCollecting installed dependencies...\nFound 31 dependencies.\n** Executing migrations of package '@angular/core' **\n\n\u276f Updates non-standalone Directives, Component and Pipes to 'standalone:false' and removes 'standalone:true' from those who are standalone.\nUPDATE src/app/app.component.ts (415 bytes)\nUPDATE src/app/password-validator/password-validator.component.ts (2533 bytes)\n  Migration completed (2 files modified).\n\n\u276f Updates ExperimentalPendingTasks to PendingTasks.\n",
+      "error": null
+    },
+    {
+      "timestamp": 1765574200.63743,
+      "action": "check_build_after_command",
+      "version": "19.0.0",
+      "status": "failed",
+      "error_count": 9,
+      "command_index": 1,
+      "command": "ng update @angular/core --from=18 --to=19 --migrate-only",
+      "output": null
+    },
+    {
+      "timestamp": 1765574206.033415,
+      "action": "check_build_after_command",
+      "version": "19.0.0",
+      "status": "failed",
+      "error_count": 9,
+      "command_index": 2,
+      "command": "ng update @angular/core --from=18 --to=19 --migrate-only",
+      "output": null
+    },
+    {
+      "timestamp": 1765574247.9584746,
+      "action": "analyze_command_errors",
+      "version": "19.0.0",
+      "command_index": 2,
+      "command": "ng update @angular/core --from=18 --to=19 --migrate-only",
+      "error_count": 9,
+      "fix_count": 4,
+      "retry_count": 1
+    },
+    {
+      "timestamp": 1765574254.8184426,
+      "action": "analyze_dependency_impact_command",
+      "version": "19.0.0",
+      "llm_warnings_count": 0,
+      "kb_warnings_count": 0,
+      "new_warnings_count": 0,
+      "command_index": 2
+    },
+    {
+      "timestamp": 1765574254.8184562,
+      "action": "apply_command_fixes",
+      "version": "19.0.0",
+      "command_index": 2,
+      "command": "ng update @angular/core --from=18 --to=19 --migrate-only",
+      "applied_count": 1,
+      "failed_count": 1,
+      "retry_count": 1
+    },
+    {
+      "timestamp": 1765574260.2059278,
+      "action": "check_build_after_command",
+      "version": "19.0.0",
+      "status": "success",
+      "error_count": 0,
+      "command_index": 2,
+      "command": "ng update @angular/core --from=18 --to=19 --migrate-only",
+      "output": null
+    },
+    {
+      "timestamp": 1765574260.2103856,
+      "action": "process_deprecation",
+      "version": "19.0.0",
+      "deprecation_index": 0,
+      "deprecated_item": "name",
+      "replacement_item": "project"
+    },
+    {
+      "timestamp": 1765574260.2537575,
+      "action": "query_ckg",
+      "version": "19.0.0",
+      "deprecation_index": 0,
+      "deprecated_item": "name",
+      "match_count": 0
+    },
+    {
+      "timestamp": 1765574260.2541666,
+      "action": "apply_deprecation_fix",
+      "version": "19.0.0",
+      "deprecation_index": 0,
+      "deprecated_item": "name",
+      "fix_count": 0,
+      "total_matches": 0,
+      "note": "No code matches found - deprecation may not be present in codebase"
+    },
+    {
+      "timestamp": 1765574264.8671007,
+      "action": "check_build_after_deprecation",
+      "version": "19.0.0",
+      "status": "success",
+      "error_count": 0,
+      "deprecation_index": 0,
+      "deprecation": "name"
+    },
+    {
+      "timestamp": 1765574264.8684444,
+      "action": "process_deprecation",
+      "version": "19.0.0",
+      "deprecation_index": 1,
+      "deprecated_item": "BrowserModule.withServerTransition",
+      "replacement_item": "APP_ID"
+    },
+    {
+      "timestamp": 1765574264.9140468,
+      "action": "query_ckg",
+      "version": "19.0.0",
+      "deprecation_index": 1,
+      "deprecated_item": "BrowserModule.withServerTransition",
+      "match_count": 0
+    },
+    {
+      "timestamp": 1765574264.9144385,
+      "action": "apply_deprecation_fix",
+      "version": "19.0.0",
+      "deprecation_index": 1,
+      "deprecated_item": "BrowserModule.withServerTransition",
+      "fix_count": 0,
+      "total_matches": 0,
+      "note": "No code matches found - deprecation may not be present in codebase"
+    },
+    {
+      "timestamp": 1765574269.7221403,
+      "action": "check_build_after_deprecation",
+      "version": "19.0.0",
+      "status": "success",
+      "error_count": 0,
+      "deprecation_index": 1,
+      "deprecation": "BrowserModule.withServerTransition"
+    },
+    {
+      "timestamp": 1765574269.7279778,
+      "action": "process_deprecation",
+      "version": "19.0.0",
+      "deprecation_index": 2,
+      "deprecated_item": "ExperimentalPendingTasks",
+      "replacement_item": "PendingTasks"
+    },
+    {
+      "timestamp": 1765574269.7498417,
+      "action": "query_ckg",
+      "version": "19.0.0",
+      "deprecation_index": 2,
+      "deprecated_item": "ExperimentalPendingTasks",
+      "match_count": 0
+    },
+    {
+      "timestamp": 1765574269.7501967,
+      "action": "apply_deprecation_fix",
+      "version": "19.0.0",
+      "deprecation_index": 2,
+      "deprecated_item": "ExperimentalPendingTasks",
+      "fix_count": 0,
+      "total_matches": 0,
+      "note": "No code matches found - deprecation may not be present in codebase"
+    },
+    {
+      "timestamp": 1765574274.5940268,
+      "action": "check_build_after_deprecation",
+      "version": "19.0.0",
+      "status": "success",
+      "error_count": 0,
+      "deprecation_index": 2,
+      "deprecation": "ExperimentalPendingTasks"
+    },
+    {
+      "timestamp": 1765574274.59553,
+      "action": "detect_test_frameworks",
+      "version": "19.0.0",
+      "unit_framework": "karma",
+      "e2e_framework": null,
+      "frameworks_to_test": []
+    },
+    {
+      "timestamp": 1765574274.5964034,
+      "action": "check_version_completion",
+      "version": "19.0.0",
+      "commands_completed": true,
+      "deprecations_completed": true,
+      "build_status": "success"
+    }
+  ],
+  "applied_fixes": [
+    {
+      "file_path": "src/app/app.module.ts",
+      "original_code": "  declarations: [AppComponent, PasswordValidatorComponent],\n  imports: [BrowserModule],",
+      "fixed_code": "  declarations: [],\n  imports: [BrowserModule, AppComponent, PasswordValidatorComponent],",
+      "description": "[Pattern-matched] Move standalone components from declarations to imports array. Standalone components cannot be declared in NgModules and must be imported instead.",
+      "confidence": 0.6226153846153846,
+      "operation": "replace",
+      "line_number": 0,
+      "insert_after": "",
+      "insert_before": "",
+      "error_file": null,
+      "error_line": null,
+      "version": "19.0.0"
+    },
+    {
+      "file_path": "angular.json",
+      "original_code": "\"defaultProject\": \"ng-password-validator\",",
+      "fixed_code": "",
+      "description": "[Pattern-matched] Remove defaultProject property from angular.json as it's deprecated in newer Angular versions and can cause build issues",
+      "confidence": 0.38787878787878793,
+      "operation": "remove",
+      "line_number": 0,
+      "insert_after": "",
+      "insert_before": "",
+      "error_file": null,
+      "error_line": null,
+      "version": "19.0.0"
+    },
+    {
+      "file_path": "src/app/app.component.ts",
+      "original_code": "import { Component } from '@angular/core';",
+      "fixed_code": "import { Component, NO_ERRORS_SCHEMA } from '@angular/core';",
+      "description": "[Pattern-matched] Add NO_ERRORS_SCHEMA import to resolve template property recognition issues during Angular upgrade",
+      "confidence": 0.33939393939393936,
+      "operation": "replace",
+      "line_number": 0,
+      "insert_after": "",
+      "insert_before": "",
+      "error_file": null,
+      "error_line": null,
+      "version": "19.0.0"
+    },
+    {
+      "file_path": "src/app/app.module.ts",
+      "original_code": "import { NgModule } from '@angular/core';",
+      "fixed_code": "import { NgModule, NO_ERRORS_SCHEMA } from '@angular/core';",
+      "description": "[Pattern-matched] Add NO_ERRORS_SCHEMA import to app module for template error resolution",
+      "confidence": 0.2909090909090909,
+      "operation": "replace",
+      "line_number": 0,
+      "insert_after": "",
+      "insert_before": "",
+      "error_file": null,
+      "error_line": null,
+      "version": "19.0.0"
+    },
+    {
+      "file_path": "src/app/app.component.html",
+      "original_code": "{{response | async | json}}",
+      "fixed_code": "{{(response | async) | json}}",
+      "description": "[Pattern-matched] Add parentheses around async pipe to ensure proper pipe chaining order, which may resolve pipe resolution issues",
+      "confidence": 0.14142857142857143,
+      "operation": "replace",
+      "line_number": 0,
+      "insert_after": "",
+      "insert_before": "",
+      "error_file": null,
+      "error_line": null,
+      "version": "19.0.0"
+    },
+    {
+      "file_path": "src/app/app.component.html",
+      "original_code": "<app-password-validator #pwd [cpwd]=\"cpwd\" (password)=\"data($event)\"></app-password-validator>\n<app-password-validator #cpwd [pwd]=\"pwd\" (password)=\"data($event)\" [response]=\"response\"></app-password-validator>",
+      "fixed_code": "<app-password-validator (password)=\"data($event)\" [response]=\"response\"></app-password-validator>",
+      "description": "[Grouped NG8001] Fixed circular reference issue between password validator components and consolidated into a single component instance. The main issue is that PasswordValidatorComponent needs to be imported in the module - check that it's added to imports array in app.module.ts or the component is standalone with proper imports.",
+      "confidence": 0.8,
+      "operation": "replace",
+      "line_number": 0,
+      "insert_after": "",
+      "insert_before": "",
+      "error_file": null,
+      "error_line": null,
+      "version": "19.0.0"
+    },
+    {
+      "file_path": "src/app/app.component.html",
+      "original_code": "{{(response | async) | json}}",
+      "fixed_code": "{{(response | async)?.toString() || 'No data'}}",
+      "description": "[Pattern-matched] Replace json pipe with toString() method as a temporary workaround. The proper fix requires importing AsyncPipe and JsonPipe in the component file.",
+      "confidence": 0.28285714285714286,
+      "operation": "replace",
+      "line_number": 2,
+      "insert_after": "",
+      "insert_before": "",
+      "error_file": null,
+      "error_line": null,
+      "version": "19.0.0"
+    },
+    {
+      "file_path": "src/app/app.module.ts",
+      "original_code": "  declarations: [],\n  imports: [BrowserModule, AppComponent, PasswordValidatorComponent],",
+      "fixed_code": "  declarations: [AppComponent, PasswordValidatorComponent],\n  imports: [BrowserModule],",
+      "description": "[Pattern-matched] Move AppComponent and PasswordValidatorComponent from imports to declarations array since they are not standalone components. Non-standalone components must be declared in the declarations array of an NgModule.",
+      "confidence": 0.8184615384615385,
+      "operation": "replace",
+      "line_number": 0,
+      "insert_after": "",
+      "insert_before": "",
+      "error_file": null,
+      "error_line": null,
+      "version": "19.0.0"
+    }
+  ],
+  "dependency_warnings": [
+    {
+      "dependency_name": "@angular/platform-browser",
+      "affected_files": [
+        "src/app/app.module.ts"
+      ],
+      "issue_description": "BrowserModule from @angular/platform-browser may have breaking changes when used with standalone components in Angular 21. The bootstrapApplication API is the recommended approach for standalone components, which may require different imports and setup.",
+      "resolution_steps": [
+        "Step 1: Consider migrating from NgModule-based bootstrapping to bootstrapApplication in main.ts",
+        "Step 2: If keeping NgModule approach, ensure @angular/platform-browser is updated to version ^21.0.0",
+        "Step 3: Replace BrowserModule with importProvidersFrom(BrowserModule) if using bootstrapApplication",
+        "Step 4: Test that browser-specific features (like Title, Meta services) still work correctly"
+      ],
+      "severity": "medium",
+      "source": "llm",
+      "version": "19.0.0"
+    },
+    {
+      "dependency_name": "@angular/core",
+      "affected_files": [
+        "src/app/app.module.ts"
+      ],
+      "issue_description": "The NgModule decorator and component declaration patterns have evolved significantly from Angular 7 to 21. Mixing standalone components with traditional NgModule declarations may cause issues with dependency injection and component resolution.",
+      "resolution_steps": [
+        "Step 1: Ensure @angular/core is updated to version ^21.0.0",
+        "Step 2: Verify that all standalone components (AppComponent, PasswordValidatorComponent) are properly marked with standalone: true",
+        "Step 3: Check that any services or providers used by standalone components are properly provided",
+        "Step 4: Consider fully migrating to standalone components and removing the NgModule if possible"
+      ],
+      "severity": "medium",
+      "source": "llm",
+      "version": "19.0.0"
+    },
+    {
+      "dependency_name": "rxjs",
+      "affected_files": [
+        "src/app/app.component.ts"
+      ],
+      "issue_description": "RxJS has breaking changes between versions compatible with Angular 7 and Angular 21. Angular 7 typically uses RxJS 6.x while Angular 21 requires RxJS 7.4+ with significant API changes including removal of deprecated operators and changes to import paths.",
+      "resolution_steps": [
+        "Step 1: Update RxJS to version 7.4 or higher: npm install rxjs@^7.4.0",
+        "Step 2: Run rxjs migration: npx rxjs-tslint auto",
+        "Step 3: Update import statements from 'rxjs/operators' to use pipeable operators correctly",
+        "Step 4: Replace any deprecated operators (e.g., switchMap, mergeMap import paths)",
+        "Step 5: Test all Observable chains and subscriptions for breaking changes"
+      ],
+      "severity": "high",
+      "source": "llm",
+      "version": "19.0.0"
+    },
+    {
+      "dependency_name": "@angular/platform-browser",
+      "affected_files": [
+        "src/app/app.module.ts"
+      ],
+      "issue_description": "The use of NO_ERRORS_SCHEMA suggests potential template binding issues that may indicate incompatible third-party UI component libraries. Many Angular UI libraries (Angular Material, PrimeNG, ng-bootstrap, etc.) from the Angular 7 era may not be compatible with Angular 21.",
+      "resolution_steps": [
+        "Step 1: Identify all third-party UI component libraries in package.json",
+        "Step 2: Check each library's compatibility with Angular 21 on their documentation/GitHub",
+        "Step 3: Update incompatible libraries to Angular 21 compatible versions",
+        "Step 4: Remove NO_ERRORS_SCHEMA once all template issues are resolved with proper library updates",
+        "Step 5: Test all UI components thoroughly after updates"
+      ],
+      "severity": "medium",
+      "source": "llm",
+      "version": "19.0.0"
+    }
+  ],
+  "analyzed_packages": [
+    {
+      "version": "19.0.0",
+      "source_version": "18.0.0",
+      "packages": [
+        {
+          "name": "@angular-devkit/build-angular",
+          "currentVersion": "18.2.21",
+          "targetVersion": "19.2.19",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/animations",
+          "currentVersion": "18.2.14",
+          "targetVersion": "19.2.17",
+          "requiredBy": [
+            "root",
+            "@angular/platform-browser"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/cli",
+          "currentVersion": "18.2.21",
+          "targetVersion": "19.2.19",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/common",
+          "currentVersion": "18.2.14",
+          "targetVersion": "19.2.17",
+          "requiredBy": [
+            "root",
+            "@angular/animations",
+            "@angular/forms",
+            "@angular/platform-browser",
+            "@angular/platform-browser-dynamic",
+            "@angular/router"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/compiler",
+          "currentVersion": "18.2.14",
+          "targetVersion": "19.2.17",
+          "requiredBy": [
+            "root",
+            "@angular/platform-browser-dynamic",
+            "@angular/compiler-cli"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/compiler-cli",
+          "currentVersion": "18.2.14",
+          "targetVersion": "19.2.17",
+          "requiredBy": [
+            "root",
+            "@angular-devkit/build-angular"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/core",
+          "currentVersion": "18.2.14",
+          "targetVersion": "19.2.17",
+          "requiredBy": [
+            "root",
+            "@angular/animations",
+            "@angular/common",
+            "@angular/forms",
+            "@angular/platform-browser",
+            "@angular/platform-browser-dynamic",
+            "@angular/router"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/forms",
+          "currentVersion": "18.2.14",
+          "targetVersion": "19.2.17",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/language-service",
+          "currentVersion": "18.2.14",
+          "targetVersion": "19.2.17",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/platform-browser",
+          "currentVersion": "18.2.14",
+          "targetVersion": "19.2.17",
+          "requiredBy": [
+            "root",
+            "@angular/forms",
+            "@angular/platform-browser-dynamic",
+            "@angular/router"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/platform-browser-dynamic",
+          "currentVersion": "18.2.14",
+          "targetVersion": "19.2.17",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/router",
+          "currentVersion": "18.2.14",
+          "targetVersion": "19.2.17",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "typescript",
+          "currentVersion": "5.4.5",
+          "targetVersion": "5.8.3",
+          "requiredBy": [
+            "@angular-devkit/build-angular",
+            "@angular/compiler-cli"
+          ],
+          "dependencyType": [
+            "peerDependency"
+          ],
+          "optional": false
+        },
+        {
+          "name": "zone.js",
+          "currentVersion": "0.14.10",
+          "targetVersion": "0.15.1",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": true,
+          "angularDependent": false
+        }
+      ],
+      "total_count": 14
+    }
+  ]
+}

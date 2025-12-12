@@ -5,8 +5,8 @@ import { AppComponent } from './app.component';
 import { PasswordValidatorComponent } from './password-validator/password-validator.component';
 
 @NgModule({
-  declarations: [],
-  imports: [BrowserModule, AppComponent, PasswordValidatorComponent],
+  declarations: [AppComponent, PasswordValidatorComponent],
+  imports: [BrowserModule],
   providers: [],
   bootstrap: [AppComponent]
 })
