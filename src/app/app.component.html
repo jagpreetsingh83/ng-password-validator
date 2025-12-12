@@ -1,5 +1,4 @@
 <pre>
-{{response | async | json}}
+{{(response | async)?.toString() || 'No data'}}
 </pre>
-<app-password-validator #pwd [cpwd]="cpwd" (password)="data($event)"></app-password-validator>
-<app-password-validator #cpwd [pwd]="pwd" (password)="data($event)" [response]="response"></app-password-validator>
+<app-password-validator (password)="data($event)" [response]="response" />
