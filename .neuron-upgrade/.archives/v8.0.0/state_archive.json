@@ -1,0 +1,1453 @@
+{
+  "version": "8.0.0",
+  "source_version": "7.0.0",
+  "upgrade_log": [
+    {
+      "timestamp": 1765572215.841924,
+      "action": "create_upgrade_branch",
+      "version": "8.0.0",
+      "branch_name": "angular-upgrade-7-0-0-to-21-0-0-20251212204335",
+      "base_branch": "master",
+      "base_branch_ref": "master",
+      "status": "success"
+    },
+    {
+      "timestamp": 1765572215.8419745,
+      "action": "initialize",
+      "version": "8.0.0",
+      "message": "Agent initialized for Angular 7.0.0 -> 21.0.0",
+      "intermediate_versions": [
+        "8.0.0",
+        "9.0.0",
+        "10.0.0",
+        "11.0.0",
+        "12.0.0",
+        "13.0.0",
+        "14.0.0",
+        "15.0.0",
+        "16.0.0",
+        "17.0.0",
+        "18.0.0",
+        "19.0.0",
+        "20.0.0",
+        "21.0.0"
+      ],
+      "branch_name": "angular-upgrade-7-0-0-to-21-0-0-20251212204335",
+      "status": "success"
+    },
+    {
+      "timestamp": 1765572272.813284,
+      "action": "run_dependency_analysis",
+      "version": "8.0.0",
+      "packages_analyzed": 29,
+      "skipped_packages": 0,
+      "status": "success"
+    },
+    {
+      "timestamp": 1765572312.0101686,
+      "action": "generate_current_version_playbook",
+      "version": "8.0.0",
+      "source_version": "7.0.0",
+      "package_upgrade_step_count": 29,
+      "command_count": 2,
+      "deprecation_count": 4,
+      "packages_count": 29,
+      "status": "success"
+    },
+    {
+      "timestamp": 1765572312.5724077,
+      "action": "prepare_package_upgrades",
+      "version": "8.0.0",
+      "node_modules_removed": true,
+      "lock_file_removed": true,
+      "status": "success"
+    },
+    {
+      "timestamp": 1765572325.4840653,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "@angular/animations",
+      "command": "npm install @angular/animations@8.2.14 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572325.544906,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "@angular/animations",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765572325.5451326,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "@angular/animations",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572329.6405683,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "@angular/cli",
+      "command": "npm install @angular/cli@8.3.29 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572329.6641507,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "@angular/cli",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765572329.664277,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "@angular/cli",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572332.4752207,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "@angular/common",
+      "command": "npm install @angular/common@8.2.14 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572332.5157573,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "@angular/common",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765572332.5159178,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "@angular/common",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572334.9116857,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "@angular/compiler",
+      "command": "npm install @angular/compiler@8.2.14 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572334.9349315,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "@angular/compiler",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765572334.9351912,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "@angular/compiler",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572337.8306687,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "@angular/compiler-cli",
+      "command": "npm install @angular/compiler-cli@8.2.14 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572337.8519683,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "@angular/compiler-cli",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765572337.8522546,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "@angular/compiler-cli",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572339.6460946,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "@angular/core",
+      "command": "npm install @angular/core@8.2.14 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572348.1156855,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "@angular/core",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765572348.116612,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "@angular/core",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572350.2664006,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "@angular/forms",
+      "command": "npm install @angular/forms@8.2.14 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572350.2918239,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "@angular/forms",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765572350.2920594,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "@angular/forms",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572352.2570071,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "@angular/language-service",
+      "command": "npm install @angular/language-service@8.2.14 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572352.265647,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "@angular/language-service",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765572352.2660353,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "@angular/language-service",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572354.1404245,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "@angular/platform-browser",
+      "command": "npm install @angular/platform-browser@8.2.14 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572354.2230978,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "@angular/platform-browser",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765572354.223371,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "@angular/platform-browser",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572355.976154,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "@angular/platform-browser-dynamic",
+      "command": "npm install @angular/platform-browser-dynamic@8.2.14 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572355.9820585,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "@angular/platform-browser-dynamic",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765572355.9822066,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "@angular/platform-browser-dynamic",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572357.7447283,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "@angular/router",
+      "command": "npm install @angular/router@8.2.14 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572357.765366,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "@angular/router",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765572357.765553,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "@angular/router",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572359.415727,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "@types/jasmine",
+      "command": "npm install @types/jasmine@2.8.23 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572359.4159627,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "@types/jasmine",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1765572359.416107,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "@types/jasmine",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572361.0762274,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "@types/jasminewd2",
+      "command": "npm install @types/jasminewd2@2.0.13 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572361.076662,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "@types/jasminewd2",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1765572361.07681,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "@types/jasminewd2",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572362.8777418,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "@types/node",
+      "command": "npm install @types/node@6.14.13 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572362.8875482,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "@types/node",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765572362.8879833,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "@types/node",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572364.6509163,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "codelyzer",
+      "command": "npm install codelyzer@5.2.2 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572364.665553,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "codelyzer",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765572364.6658714,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "codelyzer",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572366.6152625,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "core-js",
+      "command": "npm install core-js@2.6.12 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572366.6155307,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "core-js",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1765572366.6157937,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "core-js",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572368.3637586,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "jasmine-core",
+      "command": "npm install jasmine-core@4.6.1 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572368.364031,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "jasmine-core",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1765572368.3642151,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "jasmine-core",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572370.2653801,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "jasmine-spec-reporter",
+      "command": "npm install jasmine-spec-reporter@7.0.0 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572370.2861233,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "jasmine-spec-reporter",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765572370.2863457,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "jasmine-spec-reporter",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572372.5493062,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "karma",
+      "command": "npm install karma@6.4.4 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572372.549472,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "karma",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1765572372.5495412,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "karma",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572374.0051281,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "karma-chrome-launcher",
+      "command": "npm install karma-chrome-launcher@3.2.0 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572374.0053606,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "karma-chrome-launcher",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1765572374.0055358,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "karma-chrome-launcher",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572375.5395243,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "karma-coverage-istanbul-reporter",
+      "command": "npm install karma-coverage-istanbul-reporter@1.4.3 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572375.5397666,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "karma-coverage-istanbul-reporter",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1765572375.539835,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "karma-coverage-istanbul-reporter",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572377.1435778,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "karma-jasmine",
+      "command": "npm install karma-jasmine@5.1.0 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572377.1438456,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "karma-jasmine",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1765572377.1442034,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "karma-jasmine",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572378.722068,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "karma-jasmine-html-reporter",
+      "command": "npm install karma-jasmine-html-reporter@2.1.0 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572378.7224119,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "karma-jasmine-html-reporter",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1765572378.722475,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "karma-jasmine-html-reporter",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572380.2550812,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "protractor",
+      "command": "npm install protractor@5.4.4 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572380.2555096,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "protractor",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1765572380.2557583,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "protractor",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572381.7758813,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "rxjs",
+      "command": "npm install rxjs@6.6.7 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572381.8247404,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "rxjs",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765572381.8250146,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "rxjs",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572383.9391072,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "ts-node",
+      "command": "npm install ts-node@10.9.2 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572383.9469397,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "ts-node",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765572383.9471633,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "ts-node",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572385.7230017,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "tslint",
+      "command": "npm install tslint@5.20.1 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572385.7423153,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "tslint",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765572385.7425246,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "tslint",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572388.4083366,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "typescript",
+      "command": "npm install typescript@3.5.3 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572388.4086704,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "typescript",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1765572388.4087577,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "typescript",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572390.3271334,
+      "action": "execute_package_npm_install",
+      "version": "8.0.0",
+      "package": "zone.js",
+      "command": "npm install zone.js@0.9.1 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1765572390.3274832,
+      "action": "generate_package_fixes",
+      "version": "8.0.0",
+      "package": "zone.js",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1765572390.3276858,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "package": "zone.js",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765572392.1279058,
+      "action": "finalize_package_installs",
+      "version": "8.0.0",
+      "command": "npm install --force",
+      "success": true
+    },
+    {
+      "timestamp": 1765572392.6436436,
+      "action": "check_build_after_packages",
+      "version": "8.0.0",
+      "status": "failed",
+      "error_count": 2
+    },
+    {
+      "timestamp": 1765572399.3077052,
+      "action": "analyze_package_errors",
+      "version": "8.0.0",
+      "error_count": 2,
+      "fix_count": 1,
+      "retry_count": 1
+    },
+    {
+      "timestamp": 1765572399.3809774,
+      "action": "analyze_dependency_impact_package",
+      "version": "8.0.0",
+      "llm_warnings_count": 0,
+      "kb_warnings_count": 0,
+      "new_warnings_count": 0,
+      "phase": "package"
+    },
+    {
+      "timestamp": 1765572399.3810005,
+      "action": "apply_package_fixes",
+      "version": "8.0.0",
+      "applied_count": 1,
+      "failed_count": 0,
+      "retry_count": 1
+    },
+    {
+      "timestamp": 1765572406.5058823,
+      "action": "npm_install_after_package_json_fix",
+      "version": "8.0.0",
+      "success": true
+    },
+    {
+      "timestamp": 1765572409.6877937,
+      "action": "check_build_after_packages",
+      "version": "8.0.0",
+      "status": "success",
+      "error_count": 0
+    },
+    {
+      "timestamp": 1765572409.6994753,
+      "action": "execute_command",
+      "version": "8.0.0",
+      "command": "NG_DISABLE_VERSION_CHECK=1 npx @angular/cli update @angular/cli --from=7 --to=8 --migrate-only",
+      "success": false,
+      "output": "",
+      "error": "[Errno 2] No such file or directory: 'NG_DISABLE_VERSION_CHECK=1'"
+    },
+    {
+      "timestamp": 1765572412.5340452,
+      "action": "check_build_after_command",
+      "version": "8.0.0",
+      "status": "success",
+      "error_count": 0,
+      "command_index": 0,
+      "command": "NG_DISABLE_VERSION_CHECK=1 npx @angular/cli update @angular/cli --from=7 --to=8 --migrate-only",
+      "output": null
+    },
+    {
+      "timestamp": 1765572412.537857,
+      "action": "execute_command",
+      "version": "8.0.0",
+      "command": "NG_DISABLE_VERSION_CHECK=1 npx @angular/cli update @angular/core --from=7 --to=8 --migrate-only",
+      "success": false,
+      "output": "",
+      "error": "[Errno 2] No such file or directory: 'NG_DISABLE_VERSION_CHECK=1'"
+    },
+    {
+      "timestamp": 1765572415.0868783,
+      "action": "check_build_after_command",
+      "version": "8.0.0",
+      "status": "success",
+      "error_count": 0,
+      "command_index": 1,
+      "command": "NG_DISABLE_VERSION_CHECK=1 npx @angular/cli update @angular/core --from=7 --to=8 --migrate-only",
+      "output": null
+    },
+    {
+      "timestamp": 1765572415.088451,
+      "action": "process_deprecation",
+      "version": "8.0.0",
+      "deprecation_index": 0,
+      "deprecated_item": "/deep/",
+      "replacement_item": "::ng-deep"
+    },
+    {
+      "timestamp": 1765572415.1238234,
+      "action": "query_ckg",
+      "version": "8.0.0",
+      "deprecation_index": 0,
+      "deprecated_item": "/deep/",
+      "match_count": 0
+    },
+    {
+      "timestamp": 1765572415.1243205,
+      "action": "apply_deprecation_fix",
+      "version": "8.0.0",
+      "deprecation_index": 0,
+      "deprecated_item": "/deep/",
+      "fix_count": 0,
+      "total_matches": 0,
+      "note": "No code matches found - deprecation may not be present in codebase"
+    },
+    {
+      "timestamp": 1765572417.5610628,
+      "action": "check_build_after_deprecation",
+      "version": "8.0.0",
+      "status": "success",
+      "error_count": 0,
+      "deprecation_index": 0,
+      "deprecation": "/deep/"
+    },
+    {
+      "timestamp": 1765572417.5621338,
+      "action": "process_deprecation",
+      "version": "8.0.0",
+      "deprecation_index": 1,
+      "deprecated_item": "@angular/platform-webworker",
+      "replacement_item": "use standard Web Workers with Angular instead"
+    },
+    {
+      "timestamp": 1765572417.5815995,
+      "action": "query_ckg",
+      "version": "8.0.0",
+      "deprecation_index": 1,
+      "deprecated_item": "@angular/platform-webworker",
+      "match_count": 0
+    },
+    {
+      "timestamp": 1765572417.5819678,
+      "action": "apply_deprecation_fix",
+      "version": "8.0.0",
+      "deprecation_index": 1,
+      "deprecated_item": "@angular/platform-webworker",
+      "fix_count": 0,
+      "total_matches": 0,
+      "note": "No code matches found - deprecation may not be present in codebase"
+    },
+    {
+      "timestamp": 1765572420.2216578,
+      "action": "check_build_after_deprecation",
+      "version": "8.0.0",
+      "status": "success",
+      "error_count": 0,
+      "deprecation_index": 1,
+      "deprecation": "@angular/platform-webworker"
+    },
+    {
+      "timestamp": 1765572420.2243488,
+      "action": "process_deprecation",
+      "version": "8.0.0",
+      "deprecation_index": 2,
+      "deprecated_item": "wtf",
+      "replacement_item": ""
+    },
+    {
+      "timestamp": 1765572420.243305,
+      "action": "query_ckg",
+      "version": "8.0.0",
+      "deprecation_index": 2,
+      "deprecated_item": "wtf",
+      "match_count": 0
+    },
+    {
+      "timestamp": 1765572420.2438786,
+      "action": "apply_deprecation_fix",
+      "version": "8.0.0",
+      "deprecation_index": 2,
+      "deprecated_item": "wtf",
+      "fix_count": 0,
+      "total_matches": 0,
+      "note": "No code matches found - deprecation may not be present in codebase"
+    },
+    {
+      "timestamp": 1765572422.953735,
+      "action": "check_build_after_deprecation",
+      "version": "8.0.0",
+      "status": "success",
+      "error_count": 0,
+      "deprecation_index": 2,
+      "deprecation": "wtf"
+    },
+    {
+      "timestamp": 1765572422.9548798,
+      "action": "process_deprecation",
+      "version": "8.0.0",
+      "deprecation_index": 3,
+      "deprecated_item": "es5BrowserSupport",
+      "replacement_item": ""
+    },
+    {
+      "timestamp": 1765572422.97131,
+      "action": "query_ckg",
+      "version": "8.0.0",
+      "deprecation_index": 3,
+      "deprecated_item": "es5BrowserSupport",
+      "match_count": 0
+    },
+    {
+      "timestamp": 1765572422.9716148,
+      "action": "apply_deprecation_fix",
+      "version": "8.0.0",
+      "deprecation_index": 3,
+      "deprecated_item": "es5BrowserSupport",
+      "fix_count": 0,
+      "total_matches": 0,
+      "note": "No code matches found - deprecation may not be present in codebase"
+    },
+    {
+      "timestamp": 1765572425.4907587,
+      "action": "check_build_after_deprecation",
+      "version": "8.0.0",
+      "status": "success",
+      "error_count": 0,
+      "deprecation_index": 3,
+      "deprecation": "es5BrowserSupport"
+    },
+    {
+      "timestamp": 1765572425.4936302,
+      "action": "detect_test_frameworks",
+      "version": "8.0.0",
+      "unit_framework": "karma",
+      "e2e_framework": null,
+      "frameworks_to_test": []
+    },
+    {
+      "timestamp": 1765572425.49467,
+      "action": "check_version_completion",
+      "version": "8.0.0",
+      "commands_completed": true,
+      "deprecations_completed": true,
+      "build_status": "success"
+    }
+  ],
+  "applied_fixes": [
+    {
+      "file_path": "package.json",
+      "original_code": "    \"@angular-devkit/build-angular\": \"~0.10.0\",",
+      "fixed_code": "    \"@angular-devkit/build-angular\": \"~0.803.29\",",
+      "description": "[General analysis] Update @angular-devkit/build-angular to version compatible with Angular 8 to fix missing builder error",
+      "confidence": 0.95,
+      "operation": "replace",
+      "line_number": 0,
+      "insert_after": "",
+      "insert_before": "",
+      "error_file": null,
+      "error_line": null,
+      "version": "8.0.0"
+    }
+  ],
+  "dependency_warnings": [],
+  "analyzed_packages": [
+    {
+      "version": "8.0.0",
+      "source_version": "7.0.0",
+      "packages": [
+        {
+          "name": "@angular/animations",
+          "currentVersion": "7.0.1",
+          "targetVersion": "8.2.14",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/cli",
+          "currentVersion": "7.0.3",
+          "targetVersion": "8.3.29",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/common",
+          "currentVersion": "7.0.1",
+          "targetVersion": "8.2.14",
+          "requiredBy": [
+            "root",
+            "@angular/forms",
+            "@angular/platform-browser",
+            "@angular/platform-browser-dynamic",
+            "@angular/router"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/compiler",
+          "currentVersion": "7.0.1",
+          "targetVersion": "8.2.14",
+          "requiredBy": [
+            "root",
+            "@angular/platform-browser-dynamic",
+            "@angular/compiler-cli"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/compiler-cli",
+          "currentVersion": "7.0.1",
+          "targetVersion": "8.2.14",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/core",
+          "currentVersion": "7.0.1",
+          "targetVersion": "8.2.14",
+          "requiredBy": [
+            "root",
+            "@angular/animations",
+            "@angular/common",
+            "@angular/forms",
+            "@angular/platform-browser",
+            "@angular/platform-browser-dynamic",
+            "@angular/router"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/forms",
+          "currentVersion": "7.0.1",
+          "targetVersion": "8.2.14",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/language-service",
+          "currentVersion": "7.0.1",
+          "targetVersion": "8.2.14",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/platform-browser",
+          "currentVersion": "7.0.1",
+          "targetVersion": "8.2.14",
+          "requiredBy": [
+            "root",
+            "@angular/forms",
+            "@angular/platform-browser-dynamic",
+            "@angular/router"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/platform-browser-dynamic",
+          "currentVersion": "7.0.1",
+          "targetVersion": "8.2.14",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/router",
+          "currentVersion": "7.0.1",
+          "targetVersion": "8.2.14",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@types/jasmine",
+          "currentVersion": "2.8.3",
+          "targetVersion": "2.8.23",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": true,
+          "angularDependent": false
+        },
+        {
+          "name": "@types/jasminewd2",
+          "currentVersion": "2.0.2",
+          "targetVersion": "2.0.13",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": true,
+          "angularDependent": false
+        },
+        {
+          "name": "@types/node",
+          "currentVersion": "6.0.60",
+          "targetVersion": "6.14.13",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": true,
+          "angularDependent": false
+        },
+        {
+          "name": "codelyzer",
+          "currentVersion": "4.0.1",
+          "targetVersion": "5.2.2",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "core-js",
+          "currentVersion": "2.4.1",
+          "targetVersion": "2.6.12",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": true,
+          "angularDependent": false
+        },
+        {
+          "name": "jasmine-core",
+          "currentVersion": "2.8.0",
+          "targetVersion": "4.6.1",
+          "requiredBy": [
+            "karma-jasmine-html-reporter"
+          ],
+          "dependencyType": [
+            "peerDependency"
+          ],
+          "optional": false
+        },
+        {
+          "name": "jasmine-spec-reporter",
+          "currentVersion": "4.2.1",
+          "targetVersion": "7.0.0",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": true,
+          "angularDependent": false
+        },
+        {
+          "name": "karma",
+          "currentVersion": "2.0.0",
+          "targetVersion": "6.4.4",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": true,
+          "angularDependent": false
+        },
+        {
+          "name": "karma-chrome-launcher",
+          "currentVersion": "2.2.0",
+          "targetVersion": "3.2.0",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": true,
+          "angularDependent": false
+        },
+        {
+          "name": "karma-coverage-istanbul-reporter",
+          "currentVersion": "1.2.1",
+          "targetVersion": "1.4.3",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": true,
+          "angularDependent": false
+        },
+        {
+          "name": "karma-jasmine",
+          "currentVersion": "1.1.0",
+          "targetVersion": "5.1.0",
+          "requiredBy": [
+            "root",
+            "karma-jasmine-html-reporter"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": false
+        },
+        {
+          "name": "karma-jasmine-html-reporter",
+          "currentVersion": "0.2.2",
+          "targetVersion": "2.1.0",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": true,
+          "angularDependent": false
+        },
+        {
+          "name": "protractor",
+          "currentVersion": "5.4.1",
+          "targetVersion": "5.4.4",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": true,
+          "angularDependent": false
+        },
+        {
+          "name": "rxjs",
+          "currentVersion": "6.3.3",
+          "targetVersion": "6.6.7",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": true,
+          "angularDependent": false
+        },
+        {
+          "name": "ts-node",
+          "currentVersion": "4.1.0",
+          "targetVersion": "10.9.2",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": true,
+          "angularDependent": false
+        },
+        {
+          "name": "tslint",
+          "currentVersion": "5.9.1",
+          "targetVersion": "5.20.1",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": true,
+          "angularDependent": false
+        },
+        {
+          "name": "typescript",
+          "currentVersion": "3.1.3",
+          "targetVersion": "3.5.3",
+          "requiredBy": [
+            "@angular/compiler-cli"
+          ],
+          "dependencyType": [
+            "peerDependency"
+          ],
+          "optional": false
+        },
+        {
+          "name": "zone.js",
+          "currentVersion": "0.8.26",
+          "targetVersion": "0.9.1",
+          "requiredBy": [
+            "@angular/core"
+          ],
+          "dependencyType": [
+            "peerDependency"
+          ],
+          "optional": false
+        }
+      ],
+      "total_count": 29
+    }
+  ]
+}
