@@ -12,8 +12,7 @@ import { Subject } from 'rxjs';
 @Component({
     selector: 'app-password-validator',
     templateUrl: './password-validator.component.html',
-    styleUrls: ['./password-validator.component.scss'],
-    standalone: false
+    styleUrls: ['./password-validator.component.scss']
 })
 export class PasswordValidatorComponent implements OnInit {
   // Hide and Show of the Error Messages
