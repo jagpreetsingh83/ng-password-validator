@@ -1,12 +1,13 @@
 import { Component, CUSTOM_ELEMENTS_SCHEMA } from '@angular/core';
 import { Response } from '../models/models';
 import { Subject } from 'rxjs';
+import { PasswordValidatorComponent } from './password-validator/password-validator.component';
 
 @Component({
     selector: 'app-root',
     templateUrl: './app.component.html',
     styleUrls: ['./app.component.scss'],
-    standalone: false
+    imports: [PasswordValidatorComponent]
 })
 export class AppComponent {
   response = new Subject<Response>();

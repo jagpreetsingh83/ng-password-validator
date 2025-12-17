@@ -8,8 +8,8 @@ describe('PasswordValidatorComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ PasswordValidatorComponent ]
-    })
+    imports: [PasswordValidatorComponent]
+})
     .compileComponents();
   });
 
