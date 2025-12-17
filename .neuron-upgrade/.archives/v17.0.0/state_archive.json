@@ -1,0 +1,802 @@
+{
+  "version": "17.0.0",
+  "source_version": "16.0.0",
+  "upgrade_log": [
+    {
+      "timestamp": 1766013308.782106,
+      "action": "transition_to_next_version",
+      "version": "17.0.0",
+      "from_version": "16.0.0",
+      "to_version": "17.0.0",
+      "version_index": 9,
+      "status": "success"
+    },
+    {
+      "timestamp": 1766013340.0164592,
+      "action": "run_dependency_analysis",
+      "version": "17.0.0",
+      "packages_analyzed": 15,
+      "skipped_packages": 1,
+      "status": "success"
+    },
+    {
+      "timestamp": 1766013361.252653,
+      "action": "generate_current_version_playbook",
+      "version": "17.0.0",
+      "source_version": "16.0.0",
+      "package_upgrade_step_count": 15,
+      "command_count": 2,
+      "deprecation_count": 2,
+      "packages_count": 15,
+      "status": "success"
+    },
+    {
+      "timestamp": 1766013361.5866883,
+      "action": "prepare_package_upgrades",
+      "version": "17.0.0",
+      "node_modules_removed": true,
+      "lock_file_removed": true,
+      "status": "success"
+    },
+    {
+      "timestamp": 1766013370.3402774,
+      "action": "batch_install_packages",
+      "version": "17.0.0",
+      "package_count": 15,
+      "success": true
+    },
+    {
+      "timestamp": 1766013370.4028025,
+      "action": "generate_package_fixes",
+      "version": "17.0.0",
+      "package": "@angular-devkit/build-angular",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1766013370.4030817,
+      "action": "apply_package_fixes",
+      "version": "17.0.0",
+      "package": "@angular-devkit/build-angular",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766013370.4053175,
+      "action": "generate_package_fixes",
+      "version": "17.0.0",
+      "package": "@angular/animations",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1766013370.4054635,
+      "action": "apply_package_fixes",
+      "version": "17.0.0",
+      "package": "@angular/animations",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766013370.406586,
+      "action": "generate_package_fixes",
+      "version": "17.0.0",
+      "package": "@angular/cli",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1766013370.406854,
+      "action": "apply_package_fixes",
+      "version": "17.0.0",
+      "package": "@angular/cli",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766013370.4135125,
+      "action": "generate_package_fixes",
+      "version": "17.0.0",
+      "package": "@angular/common",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1766013370.413721,
+      "action": "apply_package_fixes",
+      "version": "17.0.0",
+      "package": "@angular/common",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766013370.4231298,
+      "action": "generate_package_fixes",
+      "version": "17.0.0",
+      "package": "@angular/compiler",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1766013370.4233472,
+      "action": "apply_package_fixes",
+      "version": "17.0.0",
+      "package": "@angular/compiler",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766013370.450836,
+      "action": "generate_package_fixes",
+      "version": "17.0.0",
+      "package": "@angular/compiler-cli",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1766013370.4510875,
+      "action": "apply_package_fixes",
+      "version": "17.0.0",
+      "package": "@angular/compiler-cli",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766013370.4686337,
+      "action": "generate_package_fixes",
+      "version": "17.0.0",
+      "package": "@angular/core",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1766013370.468991,
+      "action": "apply_package_fixes",
+      "version": "17.0.0",
+      "package": "@angular/core",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766013370.4741724,
+      "action": "generate_package_fixes",
+      "version": "17.0.0",
+      "package": "@angular/forms",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1766013370.474363,
+      "action": "apply_package_fixes",
+      "version": "17.0.0",
+      "package": "@angular/forms",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766013370.4755096,
+      "action": "generate_package_fixes",
+      "version": "17.0.0",
+      "package": "@angular/language-service",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1766013370.4755957,
+      "action": "apply_package_fixes",
+      "version": "17.0.0",
+      "package": "@angular/language-service",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766013370.4810753,
+      "action": "generate_package_fixes",
+      "version": "17.0.0",
+      "package": "@angular/platform-browser",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1766013370.4812925,
+      "action": "apply_package_fixes",
+      "version": "17.0.0",
+      "package": "@angular/platform-browser",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766013370.4823813,
+      "action": "generate_package_fixes",
+      "version": "17.0.0",
+      "package": "@angular/platform-browser-dynamic",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1766013370.482466,
+      "action": "apply_package_fixes",
+      "version": "17.0.0",
+      "package": "@angular/platform-browser-dynamic",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766013370.4940922,
+      "action": "generate_package_fixes",
+      "version": "17.0.0",
+      "package": "@angular/router",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1766013370.494265,
+      "action": "apply_package_fixes",
+      "version": "17.0.0",
+      "package": "@angular/router",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766013370.4958546,
+      "action": "generate_package_fixes",
+      "version": "17.0.0",
+      "package": "rxjs",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1766013370.495968,
+      "action": "apply_package_fixes",
+      "version": "17.0.0",
+      "package": "rxjs",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766013370.5166328,
+      "action": "generate_package_fixes",
+      "version": "17.0.0",
+      "package": "typescript",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1766013370.5168247,
+      "action": "apply_package_fixes",
+      "version": "17.0.0",
+      "package": "typescript",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766013370.5181723,
+      "action": "generate_package_fixes",
+      "version": "17.0.0",
+      "package": "zone.js",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1766013370.51826,
+      "action": "apply_package_fixes",
+      "version": "17.0.0",
+      "package": "zone.js",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766013371.5597327,
+      "action": "finalize_package_installs",
+      "version": "17.0.0",
+      "command": "npm install --force",
+      "success": true
+    },
+    {
+      "timestamp": 1766013376.4469054,
+      "action": "check_build_after_packages",
+      "version": "17.0.0",
+      "status": "failed",
+      "error_count": 4
+    },
+    {
+      "timestamp": 1766013405.5459278,
+      "action": "analyze_package_errors",
+      "version": "17.0.0",
+      "error_count": 4,
+      "fix_count": 5,
+      "retry_count": 1
+    },
+    {
+      "timestamp": 1766013421.7123146,
+      "action": "analyze_dependency_impact_package",
+      "version": "17.0.0",
+      "llm_warnings_count": 4,
+      "kb_warnings_count": 0,
+      "new_warnings_count": 4,
+      "phase": "package"
+    },
+    {
+      "timestamp": 1766013421.7123349,
+      "action": "apply_package_fixes",
+      "version": "17.0.0",
+      "applied_count": 2,
+      "failed_count": 2,
+      "retry_count": 1
+    },
+    {
+      "timestamp": 1766013426.6041856,
+      "action": "check_build_after_packages",
+      "version": "17.0.0",
+      "status": "failed",
+      "error_count": 1
+    },
+    {
+      "timestamp": 1766013438.4126313,
+      "action": "analyze_package_errors",
+      "version": "17.0.0",
+      "error_count": 1,
+      "fix_count": 1,
+      "retry_count": 2
+    },
+    {
+      "timestamp": 1766013451.5278504,
+      "action": "analyze_dependency_impact_package",
+      "version": "17.0.0",
+      "llm_warnings_count": 3,
+      "kb_warnings_count": 0,
+      "new_warnings_count": 3,
+      "phase": "package"
+    },
+    {
+      "timestamp": 1766013451.52788,
+      "action": "apply_package_fixes",
+      "version": "17.0.0",
+      "applied_count": 1,
+      "failed_count": 0,
+      "retry_count": 2
+    },
+    {
+      "timestamp": 1766013456.110313,
+      "action": "check_build_after_packages",
+      "version": "17.0.0",
+      "status": "success",
+      "error_count": 0
+    },
+    {
+      "timestamp": 1766013456.6367023,
+      "action": "git_commit_before_ng_update",
+      "version": "17.0.0",
+      "command": "ng update @angular/cli --from=16 --to=17 --migrate-only"
+    },
+    {
+      "timestamp": 1766013459.544647,
+      "action": "execute_command",
+      "version": "17.0.0",
+      "command": "ng update @angular/cli --from=16 --to=17 --migrate-only",
+      "success": true,
+      "output": "Using package manager: npm\nCollecting installed dependencies...\nFound 31 dependencies.\n",
+      "error": null
+    },
+    {
+      "timestamp": 1766013464.1132836,
+      "action": "check_build_after_command",
+      "version": "17.0.0",
+      "status": "success",
+      "error_count": 0,
+      "command_index": 0,
+      "command": "ng update @angular/cli --from=16 --to=17 --migrate-only",
+      "output": null
+    },
+    {
+      "timestamp": 1766013467.736396,
+      "action": "execute_command",
+      "version": "17.0.0",
+      "command": "ng update @angular/core --from=16 --to=17 --migrate-only",
+      "success": true,
+      "output": "Using package manager: npm\nCollecting installed dependencies...\nFound 31 dependencies.\n** Executing migrations of package '@angular/core' **\n\n\u276f Angular v17 introduces a new control flow syntax that uses the @ and } characters.\n  This migration replaces the existing usages with their corresponding HTML entities.\n  Migration completed (No changes made).\n\n\u276f Updates `TransferState`, `makeStateKey`, `StateKey` imports from `@angular/platform-browser` to `@angular/core`.\n  Migration completed (No chan",
+      "error": null
+    },
+    {
+      "timestamp": 1766013472.1057966,
+      "action": "check_build_after_command",
+      "version": "17.0.0",
+      "status": "success",
+      "error_count": 0,
+      "command_index": 1,
+      "command": "ng update @angular/core --from=16 --to=17 --migrate-only",
+      "output": null
+    },
+    {
+      "timestamp": 1766013472.1076326,
+      "action": "check_version_completion",
+      "version": "17.0.0",
+      "commands_completed": true,
+      "deprecations_completed": true,
+      "build_status": "success"
+    }
+  ],
+  "applied_fixes": [
+    {
+      "file_path": "src/polyfills.ts",
+      "original_code": "",
+      "fixed_code": "import 'zone.js';",
+      "description": "[General analysis] Add the correct zone.js import for Angular 17+. The old './dist/zone' import path is no longer valid in zone.js 0.14.10.",
+      "confidence": 0.9,
+      "operation": "prepend",
+      "line_number": 1,
+      "insert_after": "",
+      "insert_before": "",
+      "error_file": null,
+      "error_line": null,
+      "version": "17.0.0"
+    },
+    {
+      "file_path": "src/app/password-validator/password-validator.component.html",
+      "original_code": "      <div *ngIf=\"error.special\">Only these special characters can be used: ! @ # $</div>",
+      "fixed_code": "      <div *ngIf=\"error.special\">Only these special characters can be used: ! &#64; # $</div>",
+      "description": "[General analysis] Escape the @ symbol using HTML entity &#64; to prevent Angular from interpreting it as block syntax",
+      "confidence": 1.0,
+      "operation": "replace",
+      "line_number": 0,
+      "insert_after": "",
+      "insert_before": "",
+      "error_file": null,
+      "error_line": null,
+      "version": "17.0.0"
+    },
+    {
+      "file_path": "src/polyfills.ts",
+      "original_code": "import 'zone.js/dist/zone';",
+      "fixed_code": "import 'zone.js';",
+      "description": "[General analysis] Update zone.js import path for compatibility with zone.js 0.14.10. The '/dist/zone' path is no longer valid in newer versions.",
+      "confidence": 0.9,
+      "operation": "replace",
+      "line_number": 0,
+      "insert_after": "",
+      "insert_before": "",
+      "error_file": null,
+      "error_line": null,
+      "version": "17.0.0"
+    }
+  ],
+  "dependency_warnings": [
+    {
+      "dependency_name": "zone.js",
+      "affected_files": [
+        "src/polyfills.ts"
+      ],
+      "issue_description": "The zone.js import path has been updated for Angular 17+, indicating a major version upgrade from zone.js ~0.8.x (Angular 7) to 0.14.10+. This major version jump may introduce breaking changes in zone.js APIs and behavior that could affect application functionality.",
+      "resolution_steps": [
+        "Step 1: Update zone.js to version 0.14.10 or later in package.json",
+        "Step 2: Verify the new import path 'zone.js/dist/zone' is working correctly",
+        "Step 3: Test all async operations, change detection, and third-party integrations that rely on zone.js",
+        "Step 4: Check for any custom zone.js patches or configurations that may need updates"
+      ],
+      "severity": "medium",
+      "source": "llm",
+      "version": "17.0.0"
+    },
+    {
+      "dependency_name": "core-js",
+      "affected_files": [
+        "src/polyfills.ts"
+      ],
+      "issue_description": "core-js version used with Angular 7 (likely 2.x) may be incompatible with Angular 21. Angular 21 typically requires core-js 3.x, which has breaking changes in polyfill structure and imports.",
+      "resolution_steps": [
+        "Step 1: Update core-js to version 3.x in package.json (recommended: ^3.37.0 or later)",
+        "Step 2: Update polyfill imports in src/polyfills.ts to use core-js 3.x import paths",
+        "Step 3: Remove any core-js 2.x specific imports that are no longer valid",
+        "Step 4: Test browser compatibility, especially for older browsers that rely on these polyfills"
+      ],
+      "severity": "high",
+      "source": "llm",
+      "version": "17.0.0"
+    },
+    {
+      "dependency_name": "web-animations-js",
+      "affected_files": [
+        "src/polyfills.ts"
+      ],
+      "issue_description": "web-animations-js polyfill may no longer be necessary for Angular 21 as browser support for Web Animations API has improved significantly. Additionally, older versions may have compatibility issues with modern Angular.",
+      "resolution_steps": [
+        "Step 1: Evaluate if web-animations-js is still needed based on your browser support requirements",
+        "Step 2: If still needed, update to the latest version (^2.3.2)",
+        "Step 3: Consider removing the polyfill if supporting only modern browsers",
+        "Step 4: Test Angular animations functionality across target browsers"
+      ],
+      "severity": "low",
+      "source": "llm",
+      "version": "17.0.0"
+    },
+    {
+      "dependency_name": "classlist.js",
+      "affected_files": [
+        "src/polyfills.ts"
+      ],
+      "issue_description": "classlist.js polyfill is likely unnecessary for Angular 21 as it was primarily needed for IE9-IE11 support. Modern Angular versions have dropped support for these browsers, making this polyfill obsolete and potentially causing conflicts.",
+      "resolution_steps": [
+        "Step 1: Remove classlist.js import from polyfills.ts as it's no longer needed",
+        "Step 2: Remove classlist.js from package.json dependencies",
+        "Step 3: Verify that classList functionality works correctly in your target browsers",
+        "Step 4: Update browser support documentation to reflect dropped IE support"
+      ],
+      "severity": "low",
+      "source": "llm",
+      "version": "17.0.0"
+    },
+    {
+      "dependency_name": "core-js",
+      "affected_files": [
+        "src/polyfills.ts"
+      ],
+      "issue_description": "core-js version 2.x is no longer maintained and may not be compatible with Angular 21. Angular 21 requires core-js 3.x for proper polyfill support and modern JavaScript features.",
+      "resolution_steps": [
+        "Step 1: Update core-js to version 3.x: npm install core-js@^3.0.0",
+        "Step 2: Update polyfills.ts imports from 'core-js/es6/*' to 'core-js/es/*' if using specific imports",
+        "Step 3: Review and update any core-js specific imports in the application",
+        "Step 4: Test thoroughly as core-js 3.x has different module structure than 2.x"
+      ],
+      "severity": "high",
+      "source": "llm",
+      "version": "17.0.0"
+    },
+    {
+      "dependency_name": "web-animations-js",
+      "affected_files": [
+        "src/polyfills.ts"
+      ],
+      "issue_description": "web-animations-js polyfill may no longer be necessary for Angular 21 as modern browsers now have native Web Animations API support. Including unnecessary polyfills can increase bundle size and potentially cause conflicts.",
+      "resolution_steps": [
+        "Step 1: Check if web-animations-js is still needed by reviewing your browser support requirements",
+        "Step 2: If supporting only modern browsers, remove web-animations-js: npm uninstall web-animations-js",
+        "Step 3: Remove the import from polyfills.ts if no longer needed",
+        "Step 4: Test animations functionality across target browsers"
+      ],
+      "severity": "medium",
+      "source": "llm",
+      "version": "17.0.0"
+    },
+    {
+      "dependency_name": "classlist.js",
+      "affected_files": [
+        "src/polyfills.ts"
+      ],
+      "issue_description": "classlist.js polyfill is likely unnecessary for Angular 21 as classList API is supported in all modern browsers. This polyfill was primarily needed for IE9/IE10 support which Angular 21 no longer supports.",
+      "resolution_steps": [
+        "Step 1: Remove classlist.js dependency: npm uninstall classlist.js",
+        "Step 2: Remove the import from polyfills.ts",
+        "Step 3: Verify that your browser support matrix no longer includes browsers that need classList polyfill",
+        "Step 4: Test DOM manipulation functionality across target browsers"
+      ],
+      "severity": "low",
+      "source": "llm",
+      "version": "17.0.0"
+    }
+  ],
+  "analyzed_packages": [
+    {
+      "version": "17.0.0",
+      "source_version": "16.0.0",
+      "packages": [
+        {
+          "name": "@angular-devkit/build-angular",
+          "currentVersion": "16.2.16",
+          "targetVersion": "17.3.17",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/animations",
+          "currentVersion": "16.2.12",
+          "targetVersion": "17.3.12",
+          "requiredBy": [
+            "root",
+            "@angular/platform-browser"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/cli",
+          "currentVersion": "16.2.16",
+          "targetVersion": "17.3.17",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/common",
+          "currentVersion": "16.2.12",
+          "targetVersion": "17.3.12",
+          "requiredBy": [
+            "root",
+            "@angular/forms",
+            "@angular/platform-browser",
+            "@angular/platform-browser-dynamic",
+            "@angular/router"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/compiler",
+          "currentVersion": "16.2.12",
+          "targetVersion": "17.3.12",
+          "requiredBy": [
+            "root",
+            "@angular/platform-browser-dynamic",
+            "@angular/compiler-cli"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/compiler-cli",
+          "currentVersion": "16.2.12",
+          "targetVersion": "17.3.12",
+          "requiredBy": [
+            "root",
+            "@angular-devkit/build-angular"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/core",
+          "currentVersion": "16.2.12",
+          "targetVersion": "17.3.12",
+          "requiredBy": [
+            "root",
+            "@angular/animations",
+            "@angular/common",
+            "@angular/compiler",
+            "@angular/forms",
+            "@angular/platform-browser",
+            "@angular/platform-browser-dynamic",
+            "@angular/router"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/forms",
+          "currentVersion": "16.2.12",
+          "targetVersion": "17.3.12",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/language-service",
+          "currentVersion": "16.2.12",
+          "targetVersion": "17.3.12",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/platform-browser",
+          "currentVersion": "16.2.12",
+          "targetVersion": "17.3.12",
+          "requiredBy": [
+            "root",
+            "@angular/forms",
+            "@angular/platform-browser-dynamic",
+            "@angular/router"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/platform-browser-dynamic",
+          "currentVersion": "16.2.12",
+          "targetVersion": "17.3.12",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/router",
+          "currentVersion": "16.2.12",
+          "targetVersion": "17.3.12",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "rxjs",
+          "currentVersion": "7.8.1",
+          "targetVersion": "7.8.2",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": true,
+          "angularDependent": false
+        },
+        {
+          "name": "typescript",
+          "currentVersion": "4.9.5",
+          "targetVersion": "5.4.5",
+          "requiredBy": [
+            "@angular-devkit/build-angular",
+            "@angular/compiler-cli"
+          ],
+          "dependencyType": [
+            "peerDependency"
+          ],
+          "optional": false
+        },
+        {
+          "name": "zone.js",
+          "currentVersion": "0.13.3",
+          "targetVersion": "0.14.10",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": true,
+          "angularDependent": false
+        }
+      ],
+      "total_count": 15
+    }
+  ]
+}
