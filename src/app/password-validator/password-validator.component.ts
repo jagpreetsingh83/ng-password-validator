@@ -1,10 +1,9 @@
 import {
   Component,
   HostListener,
-  Input,
-  EventEmitter,
-  Output,
-  OnInit
+  OnInit,
+  input,
+  output
 } from '@angular/core';
 import { Error, Response } from '../../models/models';
 import { Subject } from 'rxjs';
@@ -12,31 +11,26 @@ import { Subject } from 'rxjs';
 @Component({
     selector: 'app-password-validator',
     templateUrl: './password-validator.component.html',
-    styleUrls: ['./password-validator.component.scss'],
-    standalone: false
+    styleUrls: ['./password-validator.component.scss']
 })
 export class PasswordValidatorComponent implements OnInit {
   // Hide and Show of the Error Messages
   show = false;
 
-  @Input()
-  pwd: PasswordValidatorComponent;
+  readonly pwd = input<PasswordValidatorComponent>(undefined);
 
-  @Input()
-  cpwd: PasswordValidatorComponent;
+  readonly cpwd = input<PasswordValidatorComponent>(undefined);
 
   // Output Event
-  @Output()
-  password = new EventEmitter<Response>();
+  readonly password = output<Response>();
 
   // Password
   text: string;
 
-  @Input()
-  response: Subject<Response>;
+  readonly response = input<Subject<Response>>(undefined);
 
   get confirm() {
-    return !!this.pwd;
+    return !!this.pwd();
   }
 
   // Error Object
@@ -51,8 +45,9 @@ export class PasswordValidatorComponent implements OnInit {
 
   ngOnInit() {
     // This is to handle the message box if validations are updated from the other input field
-    if (this.response) {
-      this.response.subscribe(data => {
+    const response = this.response();
+    if (response) {
+      response.subscribe(data => {
         if (this.text) {
           this.show = !data.valid;
         }
@@ -72,10 +67,12 @@ export class PasswordValidatorComponent implements OnInit {
 
   private passwordMatch() {
     let textToMatch = this.text;
-    if (this.pwd) {
-      textToMatch = this.pwd.text;
-    } else if (this.cpwd) {
-      textToMatch = this.cpwd.text;
+    const pwd = this.pwd();
+    const cpwd = this.cpwd();
+    if (pwd) {
+      textToMatch = pwd.text;
+    } else if (cpwd) {
+      textToMatch = cpwd.text;
     }
     return this.text === textToMatch;
   }
