@@ -1,30 +1,12 @@
-/* Ensure SCSS syntax is valid for newer sass version */
-// If you have any @import statements, make sure they use quotes
-// If you have any deprecated SCSS features, they may need updating
-
-// Common fix for sass 1.97.1 compatibility:
-// Replace any unquoted @import statements with quoted ones
-// Example: @import bootstrap; should be @import "bootstrap";
-@use 'sass:math';
-
 /* Angular 21 compatible styles */
 @import '~@angular/material/prebuilt-themes/indigo-pink.css';
 
-/* Ensure compatibility with new Angular build system */
-html, body { height: 100%; }
-body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
-/* Global styles */
-@import 'bootstrap/scss/bootstrap';
+/* Ensure proper CSS reset for Angular 21 */
+* {
+  box-sizing: border-box;
+}
 
-/* Fix for Angular 21 SCSS compilation */
-$enable-rounded: true;
-$enable-shadows: false;
-$enable-gradients: false;
-$enable-transitions: true;
-
-/* Ensure proper SCSS syntax for Angular 21 */
-html, body {
-  height: 100%;
+body {
   margin: 0;
   font-family: Roboto, "Helvetica Neue", sans-serif;
 }
