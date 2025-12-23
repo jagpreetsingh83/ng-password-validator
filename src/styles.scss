@@ -1,1 +1,15 @@
-/* You can add global styles to this file, and also import other style files */
+/* Global styles */
+@import '~bootstrap/scss/bootstrap';
+
+/* Fix for Angular 21 SCSS compilation */
+$enable-rounded: true;
+$enable-shadows: false;
+$enable-gradients: false;
+$enable-transitions: true;
+
+/* Ensure proper SCSS syntax for Angular 21 */
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+}
