@@ -1,10 +1,9 @@
 import {
   Component,
   HostListener,
-  EventEmitter,
-  Output,
   OnInit,
-  input
+  input,
+  output
 } from '@angular/core';
 import { Error, Response } from '../../models/models';
 import { Subject } from 'rxjs';
@@ -24,8 +23,7 @@ export class PasswordValidatorComponent implements OnInit {
   readonly cpwd = input<PasswordValidatorComponent>(undefined);
 
   // Output Event
-  @Output()
-  password = new EventEmitter<Response>();
+  readonly password = output<Response>();
 
   // Password
   text: string;
