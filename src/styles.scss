@@ -1,3 +1,12 @@
+/* Ensure SCSS syntax is valid for newer sass version */
+// If you have any @import statements, make sure they use quotes
+// If you have any deprecated SCSS features, they may need updating
+
+// Common fix for sass 1.97.1 compatibility:
+// Replace any unquoted @import statements with quoted ones
+// Example: @import bootstrap; should be @import "bootstrap";
+@use 'sass:math';
+
 /* Angular 21 compatible styles */
 @import '~@angular/material/prebuilt-themes/indigo-pink.css';
 
