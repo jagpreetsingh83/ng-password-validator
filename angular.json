@@ -121,7 +121,7 @@
       }
     }
   },
-  "defaultProject": "ng-password-validator",
+   "ng-password-validator",
   "schematics": {
     "@schematics/angular:component": {
       "prefix": "app",
