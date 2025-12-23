@@ -1,1 +1,12 @@
-/* You can add global styles to this file, and also import other style files */
+/* Angular 21 compatible styles */
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+
+/* Ensure proper CSS reset for Angular 21 */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+}

@@ -1,4 +1,4 @@
-import { async, ComponentFixture, TestBed } from '@angular/core/testing';
+import { ComponentFixture, TestBed, waitForAsync } from '@angular/core/testing';
 
 import { PasswordValidatorComponent } from './password-validator.component';
 
@@ -6,10 +6,10 @@ describe('PasswordValidatorComponent', () => {
   let component: PasswordValidatorComponent;
   let fixture: ComponentFixture<PasswordValidatorComponent>;
 
-  beforeEach(async(() => {
+  beforeEach(waitForAsync(() => {
     TestBed.configureTestingModule({
-      declarations: [ PasswordValidatorComponent ]
-    })
+    declarations: [PasswordValidatorComponent]
+})
     .compileComponents();
   }));
 
