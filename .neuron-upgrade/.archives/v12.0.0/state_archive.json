@@ -1,0 +1,1163 @@
+{
+  "version": "12.0.0",
+  "source_version": "11.0.0",
+  "upgrade_log": [
+    {
+      "timestamp": 1766502705.46015,
+      "action": "transition_to_next_version",
+      "version": "12.0.0",
+      "from_version": "11.0.0",
+      "to_version": "12.0.0",
+      "version_index": 4,
+      "status": "success"
+    },
+    {
+      "timestamp": 1766502761.7119403,
+      "action": "run_dependency_analysis",
+      "version": "12.0.0",
+      "packages_analyzed": 19,
+      "skipped_packages": 1,
+      "status": "success"
+    },
+    {
+      "timestamp": 1766502797.4131277,
+      "action": "generate_current_version_playbook",
+      "version": "12.0.0",
+      "source_version": "11.0.0",
+      "package_upgrade_step_count": 19,
+      "command_count": 2,
+      "deprecation_count": 2,
+      "packages_count": 19,
+      "status": "success"
+    },
+    {
+      "timestamp": 1766502798.087555,
+      "action": "prepare_package_upgrades",
+      "version": "12.0.0",
+      "node_modules_removed": true,
+      "lock_file_removed": true,
+      "status": "success"
+    },
+    {
+      "timestamp": 1766502809.9264932,
+      "action": "execute_package_npm_install",
+      "version": "12.0.0",
+      "package": "@angular-devkit/build-angular",
+      "command": "npm install @angular-devkit/build-angular@12.2.18 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1766502809.9957783,
+      "action": "generate_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular-devkit/build-angular",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1766502809.9960608,
+      "action": "apply_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular-devkit/build-angular",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766502811.5462468,
+      "action": "execute_package_npm_install",
+      "version": "12.0.0",
+      "package": "@angular/animations",
+      "command": "npm install @angular/animations@12.2.17 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1766502811.5465062,
+      "action": "generate_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/animations",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1766502811.546653,
+      "action": "apply_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/animations",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766502813.090092,
+      "action": "execute_package_npm_install",
+      "version": "12.0.0",
+      "package": "@angular/cdk",
+      "command": "npm install @angular/cdk@12.2.13 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1766502813.1141977,
+      "action": "generate_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/cdk",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1766502813.1144938,
+      "action": "apply_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/cdk",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766502815.6037576,
+      "action": "execute_package_npm_install",
+      "version": "12.0.0",
+      "package": "@angular/cli",
+      "command": "npm install @angular/cli@12.2.18 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1766502815.633596,
+      "action": "generate_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/cli",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1766502815.634097,
+      "action": "apply_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/cli",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766502817.2731285,
+      "action": "execute_package_npm_install",
+      "version": "12.0.0",
+      "package": "@angular/common",
+      "command": "npm install @angular/common@12.2.17 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1766502817.2852228,
+      "action": "generate_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/common",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1766502817.2854183,
+      "action": "apply_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/common",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766502818.8517075,
+      "action": "execute_package_npm_install",
+      "version": "12.0.0",
+      "package": "@angular/compiler",
+      "command": "npm install @angular/compiler@12.2.17 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1766502818.879186,
+      "action": "generate_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/compiler",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1766502818.8793678,
+      "action": "apply_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/compiler",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766502820.6876311,
+      "action": "execute_package_npm_install",
+      "version": "12.0.0",
+      "package": "@angular/compiler-cli",
+      "command": "npm install @angular/compiler-cli@12.2.17 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1766502820.7128906,
+      "action": "generate_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/compiler-cli",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1766502820.7131827,
+      "action": "apply_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/compiler-cli",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766502822.1648169,
+      "action": "execute_package_npm_install",
+      "version": "12.0.0",
+      "package": "@angular/core",
+      "command": "npm install @angular/core@12.2.17 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1766502822.1928499,
+      "action": "generate_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/core",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1766502822.1930664,
+      "action": "apply_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/core",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766502823.7868092,
+      "action": "execute_package_npm_install",
+      "version": "12.0.0",
+      "package": "@angular/forms",
+      "command": "npm install @angular/forms@12.2.17 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1766502823.8111455,
+      "action": "generate_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/forms",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1766502823.811635,
+      "action": "apply_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/forms",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766502825.201149,
+      "action": "execute_package_npm_install",
+      "version": "12.0.0",
+      "package": "@angular/language-service",
+      "command": "npm install @angular/language-service@12.2.17 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1766502825.2250686,
+      "action": "generate_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/language-service",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1766502825.2252953,
+      "action": "apply_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/language-service",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766502826.9082465,
+      "action": "execute_package_npm_install",
+      "version": "12.0.0",
+      "package": "@angular/material",
+      "command": "npm install @angular/material@12.2.13 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1766502826.9213092,
+      "action": "generate_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/material",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1766502826.921542,
+      "action": "apply_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/material",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766502828.3824034,
+      "action": "execute_package_npm_install",
+      "version": "12.0.0",
+      "package": "@angular/platform-browser",
+      "command": "npm install @angular/platform-browser@12.2.17 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1766502828.3825917,
+      "action": "generate_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/platform-browser",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1766502828.3827612,
+      "action": "apply_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/platform-browser",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766502829.8110566,
+      "action": "execute_package_npm_install",
+      "version": "12.0.0",
+      "package": "@angular/platform-browser-dynamic",
+      "command": "npm install @angular/platform-browser-dynamic@12.2.17 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1766502829.8113067,
+      "action": "generate_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/platform-browser-dynamic",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1766502829.8113647,
+      "action": "apply_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/platform-browser-dynamic",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766502831.2227936,
+      "action": "execute_package_npm_install",
+      "version": "12.0.0",
+      "package": "@angular/router",
+      "command": "npm install @angular/router@12.2.17 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1766502831.2341962,
+      "action": "generate_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/router",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1766502831.2345073,
+      "action": "apply_package_fixes",
+      "version": "12.0.0",
+      "package": "@angular/router",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766502832.6784668,
+      "action": "execute_package_npm_install",
+      "version": "12.0.0",
+      "package": "core-js",
+      "command": "npm install core-js@3.16.0 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1766502832.6788216,
+      "action": "generate_package_fixes",
+      "version": "12.0.0",
+      "package": "core-js",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1766502832.678952,
+      "action": "apply_package_fixes",
+      "version": "12.0.0",
+      "package": "core-js",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766502834.0249376,
+      "action": "execute_package_npm_install",
+      "version": "12.0.0",
+      "package": "sass",
+      "command": "npm install sass@1.97.1 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1766502834.0252032,
+      "action": "generate_package_fixes",
+      "version": "12.0.0",
+      "package": "sass",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1766502834.0253012,
+      "action": "apply_package_fixes",
+      "version": "12.0.0",
+      "package": "sass",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766502835.5225518,
+      "action": "execute_package_npm_install",
+      "version": "12.0.0",
+      "package": "tslint",
+      "command": "npm install tslint@6.1.3 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1766502835.522902,
+      "action": "generate_package_fixes",
+      "version": "12.0.0",
+      "package": "tslint",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1766502835.5229967,
+      "action": "apply_package_fixes",
+      "version": "12.0.0",
+      "package": "tslint",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766502836.920565,
+      "action": "execute_package_npm_install",
+      "version": "12.0.0",
+      "package": "typescript",
+      "command": "npm install typescript@4.3.5 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1766502836.9453902,
+      "action": "generate_package_fixes",
+      "version": "12.0.0",
+      "package": "typescript",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1766502836.9455597,
+      "action": "apply_package_fixes",
+      "version": "12.0.0",
+      "package": "typescript",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766502838.2438853,
+      "action": "execute_package_npm_install",
+      "version": "12.0.0",
+      "package": "zone.js",
+      "command": "npm install zone.js@0.16.0 --force",
+      "success": true,
+      "optional": false
+    },
+    {
+      "timestamp": 1766502838.2440503,
+      "action": "generate_package_fixes",
+      "version": "12.0.0",
+      "package": "zone.js",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1766502838.2441258,
+      "action": "apply_package_fixes",
+      "version": "12.0.0",
+      "package": "zone.js",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1766502839.5483773,
+      "action": "finalize_package_installs",
+      "version": "12.0.0",
+      "command": "npm install --force",
+      "success": true
+    },
+    {
+      "timestamp": 1766502851.0051608,
+      "action": "check_build_after_packages",
+      "version": "12.0.0",
+      "status": "failed",
+      "error_count": 1
+    },
+    {
+      "timestamp": 1766502861.0599039,
+      "action": "analyze_package_errors",
+      "version": "12.0.0",
+      "error_count": 1,
+      "fix_count": 1,
+      "retry_count": 1
+    },
+    {
+      "timestamp": 1766502861.157678,
+      "action": "analyze_dependency_impact_package",
+      "version": "12.0.0",
+      "llm_warnings_count": 0,
+      "kb_warnings_count": 0,
+      "new_warnings_count": 0,
+      "phase": "package"
+    },
+    {
+      "timestamp": 1766502861.157694,
+      "action": "apply_package_fixes",
+      "version": "12.0.0",
+      "applied_count": 1,
+      "failed_count": 0,
+      "retry_count": 1
+    },
+    {
+      "timestamp": 1766502862.6717763,
+      "action": "npm_install_after_package_json_fix",
+      "version": "12.0.0",
+      "success": true
+    },
+    {
+      "timestamp": 1766502868.3543952,
+      "action": "check_build_after_packages",
+      "version": "12.0.0",
+      "status": "failed",
+      "error_count": 1
+    },
+    {
+      "timestamp": 1766502878.0477557,
+      "action": "analyze_package_errors",
+      "version": "12.0.0",
+      "error_count": 1,
+      "fix_count": 1,
+      "retry_count": 2
+    },
+    {
+      "timestamp": 1766502878.129199,
+      "action": "apply_package_fixes",
+      "version": "12.0.0",
+      "applied_count": 0,
+      "failed_count": 1,
+      "retry_count": 2
+    },
+    {
+      "timestamp": 1766502883.8169312,
+      "action": "check_build_after_packages",
+      "version": "12.0.0",
+      "status": "failed",
+      "error_count": 1
+    },
+    {
+      "timestamp": 1766502893.7233741,
+      "action": "analyze_package_errors",
+      "version": "12.0.0",
+      "error_count": 1,
+      "fix_count": 1,
+      "retry_count": 3
+    },
+    {
+      "timestamp": 1766502893.7390842,
+      "action": "apply_package_fixes",
+      "version": "12.0.0",
+      "applied_count": 0,
+      "failed_count": 1,
+      "retry_count": 3
+    },
+    {
+      "timestamp": 1766502899.7383711,
+      "action": "check_build_after_packages",
+      "version": "12.0.0",
+      "status": "failed",
+      "error_count": 1
+    },
+    {
+      "timestamp": 1766502899.769284,
+      "action": "git_commit_before_ng_update",
+      "version": "12.0.0",
+      "command": "ng update @angular/cli --from=11 --to=12 --migrate-only"
+    },
+    {
+      "timestamp": 1766502905.394852,
+      "action": "execute_command",
+      "version": "12.0.0",
+      "command": "ng update @angular/cli --from=11 --to=12 --migrate-only",
+      "success": true,
+      "output": "Using package manager: npm\nCollecting installed dependencies...\nFound 34 dependencies.\n",
+      "error": null
+    },
+    {
+      "timestamp": 1766502911.0775235,
+      "action": "check_build_after_command",
+      "version": "12.0.0",
+      "status": "failed",
+      "error_count": 1,
+      "command_index": 0,
+      "command": "ng update @angular/cli --from=11 --to=12 --migrate-only",
+      "output": null
+    },
+    {
+      "timestamp": 1766502916.6544552,
+      "action": "check_build_after_command",
+      "version": "12.0.0",
+      "status": "failed",
+      "error_count": 1,
+      "command_index": 1,
+      "command": "ng update @angular/cli --from=11 --to=12 --migrate-only",
+      "output": null
+    },
+    {
+      "timestamp": 1766502925.5461104,
+      "action": "analyze_command_errors",
+      "version": "12.0.0",
+      "command_index": 1,
+      "command": "ng update @angular/cli --from=11 --to=12 --migrate-only",
+      "error_count": 1,
+      "fix_count": 1,
+      "retry_count": 1
+    },
+    {
+      "timestamp": 1766502925.5875137,
+      "action": "apply_command_fixes",
+      "version": "12.0.0",
+      "command_index": 1,
+      "command": "ng update @angular/cli --from=11 --to=12 --migrate-only",
+      "applied_count": 0,
+      "failed_count": 1,
+      "retry_count": 1
+    },
+    {
+      "timestamp": 1766502931.2567344,
+      "action": "check_build_after_command",
+      "version": "12.0.0",
+      "status": "failed",
+      "error_count": 1,
+      "command_index": 1,
+      "command": "ng update @angular/cli --from=11 --to=12 --migrate-only",
+      "output": null
+    },
+    {
+      "timestamp": 1766502940.4157205,
+      "action": "analyze_command_errors",
+      "version": "12.0.0",
+      "command_index": 1,
+      "command": "ng update @angular/cli --from=11 --to=12 --migrate-only",
+      "error_count": 1,
+      "fix_count": 1,
+      "retry_count": 2
+    },
+    {
+      "timestamp": 1766502940.5163257,
+      "action": "apply_command_fixes",
+      "version": "12.0.0",
+      "command_index": 1,
+      "command": "ng update @angular/cli --from=11 --to=12 --migrate-only",
+      "applied_count": 0,
+      "failed_count": 1,
+      "retry_count": 2
+    },
+    {
+      "timestamp": 1766502946.2129507,
+      "action": "check_build_after_command",
+      "version": "12.0.0",
+      "status": "failed",
+      "error_count": 1,
+      "command_index": 1,
+      "command": "ng update @angular/cli --from=11 --to=12 --migrate-only",
+      "output": null
+    },
+    {
+      "timestamp": 1766502955.2651227,
+      "action": "analyze_command_errors",
+      "version": "12.0.0",
+      "command_index": 1,
+      "command": "ng update @angular/cli --from=11 --to=12 --migrate-only",
+      "error_count": 1,
+      "fix_count": 1,
+      "retry_count": 3
+    },
+    {
+      "timestamp": 1766502955.3304627,
+      "action": "apply_command_fixes",
+      "version": "12.0.0",
+      "command_index": 1,
+      "command": "ng update @angular/cli --from=11 --to=12 --migrate-only",
+      "applied_count": 0,
+      "failed_count": 1,
+      "retry_count": 3
+    },
+    {
+      "timestamp": 1766502961.023336,
+      "action": "check_build_after_command",
+      "version": "12.0.0",
+      "status": "failed",
+      "error_count": 1,
+      "command_index": 1,
+      "command": "ng update @angular/cli --from=11 --to=12 --migrate-only",
+      "output": null
+    },
+    {
+      "timestamp": 1766502964.8115847,
+      "action": "execute_command",
+      "version": "12.0.0",
+      "command": "ng update @angular/core --from=11 --to=12 --migrate-only",
+      "success": true,
+      "output": "Using package manager: npm\nCollecting installed dependencies...\nFound 34 dependencies.\n** Executing migrations of package '@angular/core' **\n\n\u276f Removes `canActivate` from a `Route` config when `redirectTo` is also present.\n  Migration completed (No changes made).\n\n\u276f In Angular version 12, the type of ActivatedRouteSnapshot.fragment is nullable.\n  This migration automatically adds non-null assertions to it.\n  Migration completed (No changes made).\n\n\u276f `XhrFactory` has been moved from `@angular/com",
+      "error": null
+    },
+    {
+      "timestamp": 1766502970.383642,
+      "action": "check_build_after_command",
+      "version": "12.0.0",
+      "status": "failed",
+      "error_count": 1,
+      "command_index": 1,
+      "command": "ng update @angular/core --from=11 --to=12 --migrate-only",
+      "output": null
+    },
+    {
+      "timestamp": 1766502976.06898,
+      "action": "check_build_after_command",
+      "version": "12.0.0",
+      "status": "failed",
+      "error_count": 1,
+      "command_index": 2,
+      "command": "ng update @angular/core --from=11 --to=12 --migrate-only",
+      "output": null
+    },
+    {
+      "timestamp": 1766502984.8651073,
+      "action": "analyze_command_errors",
+      "version": "12.0.0",
+      "command_index": 2,
+      "command": "ng update @angular/core --from=11 --to=12 --migrate-only",
+      "error_count": 1,
+      "fix_count": 1,
+      "retry_count": 1
+    },
+    {
+      "timestamp": 1766502984.941467,
+      "action": "apply_command_fixes",
+      "version": "12.0.0",
+      "command_index": 2,
+      "command": "ng update @angular/core --from=11 --to=12 --migrate-only",
+      "applied_count": 0,
+      "failed_count": 1,
+      "retry_count": 1
+    },
+    {
+      "timestamp": 1766502990.4293575,
+      "action": "check_build_after_command",
+      "version": "12.0.0",
+      "status": "failed",
+      "error_count": 1,
+      "command_index": 2,
+      "command": "ng update @angular/core --from=11 --to=12 --migrate-only",
+      "output": null
+    },
+    {
+      "timestamp": 1766502999.5528412,
+      "action": "analyze_command_errors",
+      "version": "12.0.0",
+      "command_index": 2,
+      "command": "ng update @angular/core --from=11 --to=12 --migrate-only",
+      "error_count": 1,
+      "fix_count": 1,
+      "retry_count": 2
+    },
+    {
+      "timestamp": 1766502999.6271055,
+      "action": "apply_command_fixes",
+      "version": "12.0.0",
+      "command_index": 2,
+      "command": "ng update @angular/core --from=11 --to=12 --migrate-only",
+      "applied_count": 0,
+      "failed_count": 1,
+      "retry_count": 2
+    },
+    {
+      "timestamp": 1766503005.4147258,
+      "action": "check_build_after_command",
+      "version": "12.0.0",
+      "status": "failed",
+      "error_count": 1,
+      "command_index": 2,
+      "command": "ng update @angular/core --from=11 --to=12 --migrate-only",
+      "output": null
+    },
+    {
+      "timestamp": 1766503020.4045486,
+      "action": "analyze_command_errors",
+      "version": "12.0.0",
+      "command_index": 2,
+      "command": "ng update @angular/core --from=11 --to=12 --migrate-only",
+      "error_count": 1,
+      "fix_count": 1,
+      "retry_count": 3
+    },
+    {
+      "timestamp": 1766503020.444909,
+      "action": "apply_command_fixes",
+      "version": "12.0.0",
+      "command_index": 2,
+      "command": "ng update @angular/core --from=11 --to=12 --migrate-only",
+      "applied_count": 0,
+      "failed_count": 1,
+      "retry_count": 3
+    },
+    {
+      "timestamp": 1766503027.035973,
+      "action": "check_build_after_command",
+      "version": "12.0.0",
+      "status": "failed",
+      "error_count": 1,
+      "command_index": 2,
+      "command": "ng update @angular/core --from=11 --to=12 --migrate-only",
+      "output": null
+    },
+    {
+      "timestamp": 1766503027.042392,
+      "action": "check_version_completion",
+      "version": "12.0.0",
+      "commands_completed": true,
+      "deprecations_completed": true,
+      "build_status": "failed"
+    }
+  ],
+  "applied_fixes": [
+    {
+      "file_path": "package.json",
+      "original_code": "",
+      "fixed_code": "    \"zone.js\": \"~0.11.4\",",
+      "description": "[General analysis] Add or update zone.js dependency to version compatible with Angular 12. The zone.js/plugins/zone-legacy path structure changed in newer versions, and version 0.11.4 is the recommended version for Angular 12.",
+      "confidence": 0.9,
+      "operation": "insert",
+      "line_number": 6,
+      "insert_after": "\"dependencies\": {",
+      "insert_before": "",
+      "error_file": null,
+      "error_line": null,
+      "version": "12.0.0"
+    }
+  ],
+  "dependency_warnings": [],
+  "analyzed_packages": [
+    {
+      "version": "12.0.0",
+      "source_version": "11.0.0",
+      "packages": [
+        {
+          "name": "@angular-devkit/build-angular",
+          "currentVersion": "0.800.0",
+          "targetVersion": "12.2.18",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/animations",
+          "currentVersion": "11.2.14",
+          "targetVersion": "12.2.17",
+          "requiredBy": [
+            "root",
+            "@angular/material",
+            "@angular/platform-browser"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/cdk",
+          "currentVersion": "11.2.13",
+          "targetVersion": "12.2.13",
+          "requiredBy": [
+            "root",
+            "@angular/material"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/cli",
+          "currentVersion": "11.2.19",
+          "targetVersion": "12.2.18",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/common",
+          "currentVersion": "11.2.14",
+          "targetVersion": "12.2.17",
+          "requiredBy": [
+            "root",
+            "@angular/cdk",
+            "@angular/forms",
+            "@angular/material",
+            "@angular/platform-browser",
+            "@angular/platform-browser-dynamic",
+            "@angular/router"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/compiler",
+          "currentVersion": "11.2.14",
+          "targetVersion": "12.2.17",
+          "requiredBy": [
+            "root",
+            "@angular/platform-browser-dynamic",
+            "@angular/compiler-cli"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/compiler-cli",
+          "currentVersion": "11.2.14",
+          "targetVersion": "12.2.17",
+          "requiredBy": [
+            "root",
+            "@angular-devkit/build-angular"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/core",
+          "currentVersion": "11.2.14",
+          "targetVersion": "12.2.17",
+          "requiredBy": [
+            "root",
+            "@angular/animations",
+            "@angular/cdk",
+            "@angular/common",
+            "@angular/forms",
+            "@angular/material",
+            "@angular/platform-browser",
+            "@angular/platform-browser-dynamic",
+            "@angular/router"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/forms",
+          "currentVersion": "11.2.14",
+          "targetVersion": "12.2.17",
+          "requiredBy": [
+            "root",
+            "@angular/material"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/language-service",
+          "currentVersion": "11.2.14",
+          "targetVersion": "12.2.17",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/material",
+          "currentVersion": "11.2.13",
+          "targetVersion": "12.2.13",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/platform-browser",
+          "currentVersion": "11.2.14",
+          "targetVersion": "12.2.17",
+          "requiredBy": [
+            "root",
+            "@angular/forms",
+            "@angular/platform-browser-dynamic",
+            "@angular/router"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/platform-browser-dynamic",
+          "currentVersion": "11.2.14",
+          "targetVersion": "12.2.17",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/router",
+          "currentVersion": "11.2.14",
+          "targetVersion": "12.2.17",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "core-js",
+          "currentVersion": "2.6.12",
+          "targetVersion": "3.16.0",
+          "requiredBy": [
+            "@angular-devkit/build-angular"
+          ],
+          "dependencyType": [
+            "dependency"
+          ],
+          "optional": false
+        },
+        {
+          "name": "sass",
+          "currentVersion": "1.97.1",
+          "targetVersion": "1.97.1",
+          "requiredBy": [
+            "@angular-devkit/build-angular"
+          ],
+          "dependencyType": [
+            "dependency"
+          ],
+          "optional": false
+        },
+        {
+          "name": "tslint",
+          "currentVersion": "5.20.1",
+          "targetVersion": "6.1.3",
+          "requiredBy": [
+            "@angular-devkit/build-angular"
+          ],
+          "dependencyType": [
+            "peerDependency"
+          ],
+          "optional": true
+        },
+        {
+          "name": "typescript",
+          "currentVersion": "4.1.6",
+          "targetVersion": "4.3.5",
+          "requiredBy": [
+            "@angular-devkit/build-angular",
+            "@angular/compiler-cli"
+          ],
+          "dependencyType": [
+            "peerDependency"
+          ],
+          "optional": false
+        },
+        {
+          "name": "zone.js",
+          "currentVersion": "0.16.0",
+          "targetVersion": "0.16.0",
+          "requiredBy": [
+            "@angular/core"
+          ],
+          "dependencyType": [
+            "peerDependency"
+          ],
+          "optional": false
+        }
+      ],
+      "total_count": 19
+    }
+  ]
+}
