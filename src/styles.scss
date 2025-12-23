@@ -1,5 +1,11 @@
+/* Angular 21 compatible styles */
+@import '~@angular/material/prebuilt-themes/indigo-pink.css';
+
+/* Ensure compatibility with new Angular build system */
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
 /* Global styles */
-@import '~bootstrap/scss/bootstrap';
+@import 'bootstrap/scss/bootstrap';
 
 /* Fix for Angular 21 SCSS compilation */
 $enable-rounded: true;
